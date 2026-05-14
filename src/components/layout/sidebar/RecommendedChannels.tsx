@@ -1,0 +1,41 @@
+'use client';
+import { Separator } from '@base-ui/react/separator';
+import { channel } from 'diagnostics_channel';
+import { useTranslations } from 'next-intl';
+
+import { useFindRecommendedChannelsQuery } from '@/graphql/generated/output';
+
+import useSidebar from '@/hooks/useSidebar';
+
+import ChannelItem, { ChannelAvatarSkeleton } from './ChannelItem';
+
+function RecommendedChannels() {
+	const t = useTranslations('layout.sidebar.recommended');
+
+	const { isCollapsed } = useSidebar();
+
+	const { data, loading: isLoadingRecommended } =
+		useFindRecommendedChannelsQuery();
+
+	const channels = data?.findRecommendedChannels ?? [];
+
+	return (
+		<div>
+			<Separator className={'bg-border mb-3 h-0.5'} />
+			{!isCollapsed && (
+				<h2 className='text-foreground mb-2 px-2 text-lg font-semibold'>
+					{t('heading')}
+				</h2>
+			)}
+			{isLoadingRecommended
+				? Array.from({ length: 7 }).map((_, index) => (
+						<ChannelAvatarSkeleton key={index} />
+					))
+				: channels.map((channel, index) => (
+						<ChannelItem key={index} channel={channel} />
+					))}
+		</div>
+	);
+}
+
+export default RecommendedChannels;

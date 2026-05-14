@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/mrcre/Documents/NEXT/TeaTwitchCopy/teastream-frontend/src/components/features/keys/settings/KeysSettings.tsx"],"sourcesContent":["import React from 'react';\r\n\r\ntype Props = {};\r\n\r\nfunction KeysSettings({}: Props) {\r\n\treturn <div>KeysSettings</div>;\r\n}\r\n\r\nexport default KeysSettings;\r\n"],"names":[],"mappings":";;;;;;AAIA,SAAS,aAAa,EAAS;IAC9B,qBAAO,8OAAC;kBAAI;;;;;;AACb;uCAEe"}},
+    {"offset": {"line": 38, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/mrcre/Documents/NEXT/TeaTwitchCopy/teastream-frontend/src/app/%28site%29/dashboard/keys/page.tsx"],"sourcesContent":["import type { Metadata } from 'next';\r\nimport { getTranslations } from 'next-intl/server';\r\n\r\nimport KeysSettings from '@/components/features/keys/settings/KeysSettings';\r\n\r\nexport async function generateMetadata(): Promise<Metadata> {\r\n\tconst t = await getTranslations('dashboard.keys.header');\r\n\treturn {\r\n\t\ttitle: t('heading'),\r\n\t\tdescription: t('description'),\r\n\t\trobots: { index: false, follow: false }\r\n\t};\r\n}\r\nfunction KeysPage() {\r\n\treturn <KeysSettings />;\r\n}\r\n\r\nexport default KeysPage;\r\n"],"names":[],"mappings":";;;;;;;AACA;AAEA;;;;AAEO,eAAe;IACrB,MAAM,IAAI,MAAM,IAAA,2QAAe,EAAC;IAChC,OAAO;QACN,OAAO,EAAE;QACT,aAAa,EAAE;QACf,QAAQ;YAAE,OAAO;YAAO,QAAQ;QAAM;IACvC;AACD;AACA,SAAS;IACR,qBAAO,8OAAC,6KAAY;;;;;AACrB;uCAEe"}}]
+}

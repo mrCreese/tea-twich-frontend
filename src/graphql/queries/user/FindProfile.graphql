@@ -1,0 +1,19 @@
+query FindProfile {
+	findProfile {
+		username
+		displayName
+		email
+		avatar
+		bio
+		isTotpEnabled
+		notificationSettings {
+			siteNotifications
+			telegramNotifications
+		}
+
+		stream {
+			serverUrl
+			streamKey
+		}
+	}
+}

@@ -1,0 +1,64 @@
+{
+  "node": {
+    "00df7de200e530558696920a249fcf6de661fb3e61": {
+      "workers": {
+        "app/(site)/dashboard/keys/page": {
+          "moduleId": "[project]/.next-internal/server/app/(site)/dashboard/keys/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/libs/i18n/language.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getCurrentLanguage",
+          "filename": "src/libs/i18n/language.ts"
+        },
+        "app/(site)/dashboard/settings/page": {
+          "moduleId": "[project]/.next-internal/server/app/(site)/dashboard/settings/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/libs/i18n/language.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getCurrentLanguage",
+          "filename": "src/libs/i18n/language.ts"
+        },
+        "app/account/login/page": {
+          "moduleId": "[project]/.next-internal/server/app/account/login/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/libs/i18n/language.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getCurrentLanguage",
+          "filename": "src/libs/i18n/language.ts"
+        }
+      },
+      "layer": {
+        "app/(site)/dashboard/keys/page": "rsc",
+        "app/(site)/dashboard/settings/page": "rsc",
+        "app/account/login/page": "rsc"
+      },
+      "filename": "src/libs/i18n/language.ts",
+      "exportedName": "getCurrentLanguage"
+    },
+    "403b598b827afe5564dfeda33592234eb08d2c344f": {
+      "workers": {
+        "app/(site)/dashboard/keys/page": {
+          "moduleId": "[project]/.next-internal/server/app/(site)/dashboard/keys/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/libs/i18n/language.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "setLanguage",
+          "filename": "src/libs/i18n/language.ts"
+        },
+        "app/(site)/dashboard/settings/page": {
+          "moduleId": "[project]/.next-internal/server/app/(site)/dashboard/settings/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/libs/i18n/language.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "setLanguage",
+          "filename": "src/libs/i18n/language.ts"
+        },
+        "app/account/login/page": {
+          "moduleId": "[project]/.next-internal/server/app/account/login/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/libs/i18n/language.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "setLanguage",
+          "filename": "src/libs/i18n/language.ts"
+        }
+      },
+      "layer": {
+        "app/(site)/dashboard/keys/page": "rsc",
+        "app/(site)/dashboard/settings/page": "action-browser",
+        "app/account/login/page": "rsc"
+      },
+      "filename": "src/libs/i18n/language.ts",
+      "exportedName": "setLanguage"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "+TDQAHU2jNkWyhDk5rzQ2ud16hjcnP0tfX79+PF4giA="
+}

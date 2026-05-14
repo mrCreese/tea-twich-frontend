@@ -1,0 +1,35 @@
+{
+  "node": {
+    "00df7de200e530558696920a249fcf6de661fb3e61": {
+      "workers": {
+        "app/(site)/page": {
+          "moduleId": "[project]/.next-internal/server/app/(site)/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/libs/i18n/language.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getCurrentLanguage",
+          "filename": "src/libs/i18n/language.ts"
+        }
+      },
+      "layer": {
+        "app/(site)/page": "rsc"
+      },
+      "exportedName": "getCurrentLanguage",
+      "filename": "src/libs/i18n/language.ts"
+    },
+    "403b598b827afe5564dfeda33592234eb08d2c344f": {
+      "workers": {
+        "app/(site)/page": {
+          "moduleId": "[project]/.next-internal/server/app/(site)/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/libs/i18n/language.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "setLanguage",
+          "filename": "src/libs/i18n/language.ts"
+        }
+      },
+      "layer": {
+        "app/(site)/page": "rsc"
+      },
+      "exportedName": "setLanguage",
+      "filename": "src/libs/i18n/language.ts"
+    }
+  },
+  "edge": {}
+}
