@@ -843,10 +843,12 @@ __turbopack_context__.s([
     ()=>__TURBOPACK__default__export__
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$tw$2d$merge$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/utils/tw-merge.ts [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$common$2f$Card$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/ui/common/Card.tsx [app-ssr] (ecmascript)");
 ;
 ;
-function CardContainer({ heading, description, rightContent, children, Icon }) {
+;
+function CardContainer({ heading, description, rightContent, children, Icon, isRightContentFull = false }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$common$2f$Card$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Card"], {
         className: "p-4",
         children: [
@@ -862,12 +864,12 @@ function CardContainer({ heading, description, rightContent, children, Icon }) {
                                     className: "sizw-7 text-secondary"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/ui/elements/CardContainer.tsx",
-                                    lineNumber: 27,
+                                    lineNumber: 31,
                                     columnNumber: 8
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/components/ui/elements/CardContainer.tsx",
-                                lineNumber: 26,
+                                lineNumber: 30,
                                 columnNumber: 7
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -878,40 +880,41 @@ function CardContainer({ heading, description, rightContent, children, Icon }) {
                                         children: heading
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/ui/elements/CardContainer.tsx",
-                                        lineNumber: 31,
+                                        lineNumber: 35,
                                         columnNumber: 7
                                     }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                    description && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                         className: "text-muted-foreground max-w-4xl text-sm",
                                         children: description
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/ui/elements/CardContainer.tsx",
-                                        lineNumber: 34,
-                                        columnNumber: 7
+                                        lineNumber: 39,
+                                        columnNumber: 8
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/ui/elements/CardContainer.tsx",
-                                lineNumber: 30,
+                                lineNumber: 34,
                                 columnNumber: 6
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/ui/elements/CardContainer.tsx",
-                        lineNumber: 24,
+                        lineNumber: 28,
                         columnNumber: 5
                     }, this),
                     rightContent && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$tw$2d$merge$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])(isRightContentFull ? 'ml-6 w-full' : ''),
                         children: rightContent
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui/elements/CardContainer.tsx",
-                        lineNumber: 39,
-                        columnNumber: 22
+                        lineNumber: 46,
+                        columnNumber: 6
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/ui/elements/CardContainer.tsx",
-                lineNumber: 23,
+                lineNumber: 27,
                 columnNumber: 4
             }, this),
             children && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -919,13 +922,13 @@ function CardContainer({ heading, description, rightContent, children, Icon }) {
                 children: children
             }, void 0, false, {
                 fileName: "[project]/src/components/ui/elements/CardContainer.tsx",
-                lineNumber: 41,
+                lineNumber: 53,
                 columnNumber: 17
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/ui/elements/CardContainer.tsx",
-        lineNumber: 22,
+        lineNumber: 26,
         columnNumber: 3
     }, this);
 }
@@ -2680,7 +2683,6 @@ function ChangeThemeForm() {
         theme,
         form
     ]);
-    console.log(form.getValues());
     function onChange(value) {
         const newThema = value ? 'dark' : 'light';
         setTheme(newThema);
@@ -2699,17 +2701,17 @@ function ChangeThemeForm() {
                     onChange: onChange
                 }, void 0, false, {
                     fileName: "[project]/src/components/features/user/appearance/ChangeThemeForm.tsx",
-                    lineNumber: 46,
+                    lineNumber: 44,
                     columnNumber: 6
                 }, void 0)
         }, void 0, false, {
             fileName: "[project]/src/components/features/user/appearance/ChangeThemeForm.tsx",
-            lineNumber: 42,
+            lineNumber: 40,
             columnNumber: 4
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/components/features/user/appearance/ChangeThemeForm.tsx",
-        lineNumber: 41,
+        lineNumber: 39,
         columnNumber: 3
     }, this);
 }
@@ -2793,7 +2795,7 @@ function ChangeNotificationsSettingsForm() {
         length: 2
     }).map((_, index)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$elements$2f$ToggleCard$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["ToggleCardSkeleton"], {}, index, false, {
             fileName: "[project]/src/components/features/user/notifications/ChangeNotificationsSettingsForm.tsx",
-            lineNumber: 84,
+            lineNumber: 72,
             columnNumber: 4
         }, this)) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$common$2f$Form$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Form"], {
         ...form,
@@ -2809,12 +2811,12 @@ function ChangeNotificationsSettingsForm() {
                         onChange: (value)=>onChange('siteNotifications', value)
                     }, void 0, false, {
                         fileName: "[project]/src/components/features/user/notifications/ChangeNotificationsSettingsForm.tsx",
-                        lineNumber: 92,
+                        lineNumber: 80,
                         columnNumber: 6
                     }, void 0)
             }, void 0, false, {
                 fileName: "[project]/src/components/features/user/notifications/ChangeNotificationsSettingsForm.tsx",
-                lineNumber: 88,
+                lineNumber: 76,
                 columnNumber: 4
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$common$2f$Form$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["FormField"], {
@@ -2828,18 +2830,18 @@ function ChangeNotificationsSettingsForm() {
                         onChange: (value)=>onChange('telegramNotifications', value)
                     }, void 0, false, {
                         fileName: "[project]/src/components/features/user/notifications/ChangeNotificationsSettingsForm.tsx",
-                        lineNumber: 105,
+                        lineNumber: 93,
                         columnNumber: 6
                     }, void 0)
             }, void 0, false, {
                 fileName: "[project]/src/components/features/user/notifications/ChangeNotificationsSettingsForm.tsx",
-                lineNumber: 101,
+                lineNumber: 89,
                 columnNumber: 4
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/features/user/notifications/ChangeNotificationsSettingsForm.tsx",
-        lineNumber: 87,
+        lineNumber: 75,
         columnNumber: 3
     }, this);
 }
@@ -4120,11 +4122,11 @@ __turbopack_context__.s([
     ()=>SessionModal
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$pbe$2f$react$2d$yandex$2d$maps$2f$dist$2f$react$2d$yandex$2d$maps$2e$esm$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/@pbe/react-yandex-maps/dist/react-yandex-maps.esm.js [app-ssr] (ecmascript)");
+//import { Map, Placemark, YMaps } from '@pbe/react-yandex-maps';
+// cercare alternativa al yandex-map
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2d$intl$2f$dist$2f$esm$2f$development$2f$react$2d$client$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next-intl/dist/esm/development/react-client/index.js [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$common$2f$Dialog$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/ui/common/Dialog.tsx [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$format$2d$date$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/utils/format-date.ts [app-ssr] (ecmascript)");
-;
 ;
 ;
 ;
@@ -4141,7 +4143,7 @@ function SessionModal({ session, children }) {
                 render: children
             }, void 0, false, {
                 fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-                lineNumber: 29,
+                lineNumber: 30,
                 columnNumber: 4
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$common$2f$Dialog$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["DialogContent"], {
@@ -4151,7 +4153,7 @@ function SessionModal({ session, children }) {
                         children: t('heading')
                     }, void 0, false, {
                         fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-                        lineNumber: 31,
+                        lineNumber: 32,
                         columnNumber: 5
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4165,7 +4167,7 @@ function SessionModal({ session, children }) {
                                         children: t('device')
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-                                        lineNumber: 34,
+                                        lineNumber: 35,
                                         columnNumber: 7
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -4173,13 +4175,13 @@ function SessionModal({ session, children }) {
                                         children: `${session.metadata.device.browser}, ${session.metadata.device.os}`
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-                                        lineNumber: 35,
+                                        lineNumber: 36,
                                         columnNumber: 7
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-                                lineNumber: 33,
+                                lineNumber: 34,
                                 columnNumber: 6
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4190,7 +4192,7 @@ function SessionModal({ session, children }) {
                                         children: t('location')
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-                                        lineNumber: 40,
+                                        lineNumber: 41,
                                         columnNumber: 7
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -4198,13 +4200,13 @@ function SessionModal({ session, children }) {
                                         children: `${session.metadata.location.country}, ${session.metadata.location.city}`
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-                                        lineNumber: 41,
+                                        lineNumber: 42,
                                         columnNumber: 7
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-                                lineNumber: 39,
+                                lineNumber: 40,
                                 columnNumber: 6
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4215,7 +4217,7 @@ function SessionModal({ session, children }) {
                                         children: t('ipAdress')
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-                                        lineNumber: 46,
+                                        lineNumber: 47,
                                         columnNumber: 7
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -4223,13 +4225,13 @@ function SessionModal({ session, children }) {
                                         children: `${session.metadata.ip}`
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-                                        lineNumber: 47,
+                                        lineNumber: 48,
                                         columnNumber: 7
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-                                lineNumber: 45,
+                                lineNumber: 46,
                                 columnNumber: 6
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4240,7 +4242,7 @@ function SessionModal({ session, children }) {
                                         children: t('createdAt')
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-                                        lineNumber: 52,
+                                        lineNumber: 53,
                                         columnNumber: 7
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -4248,66 +4250,31 @@ function SessionModal({ session, children }) {
                                         children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$format$2d$date$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatDate"])(session.createdAt, true)
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-                                        lineNumber: 53,
+                                        lineNumber: 54,
                                         columnNumber: 7
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-                                lineNumber: 51,
+                                lineNumber: 52,
                                 columnNumber: 6
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-                        lineNumber: 32,
-                        columnNumber: 5
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$pbe$2f$react$2d$yandex$2d$maps$2f$dist$2f$react$2d$yandex$2d$maps$2e$esm$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["YMaps"], {
-                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            style: {
-                                width: '100%',
-                                height: '300px'
-                            },
-                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$pbe$2f$react$2d$yandex$2d$maps$2f$dist$2f$react$2d$yandex$2d$maps$2e$esm$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Map"], {
-                                defaultState: {
-                                    center,
-                                    zoom: 11
-                                },
-                                width: "100%",
-                                height: "100%",
-                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$pbe$2f$react$2d$yandex$2d$maps$2f$dist$2f$react$2d$yandex$2d$maps$2e$esm$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Placemark"], {
-                                    geometry: center
-                                }, void 0, false, {
-                                    fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-                                    lineNumber: 65,
-                                    columnNumber: 8
-                                }, this)
-                            }, void 0, false, {
-                                fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-                                lineNumber: 60,
-                                columnNumber: 7
-                            }, this)
-                        }, void 0, false, {
-                            fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-                            lineNumber: 59,
-                            columnNumber: 6
-                        }, this)
-                    }, void 0, false, {
-                        fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-                        lineNumber: 58,
+                        lineNumber: 33,
                         columnNumber: 5
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-                lineNumber: 30,
+                lineNumber: 31,
                 columnNumber: 4
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-        lineNumber: 28,
+        lineNumber: 29,
         columnNumber: 3
     }, this);
 }

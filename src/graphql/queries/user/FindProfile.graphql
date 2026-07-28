@@ -1,10 +1,12 @@
 query FindProfile {
 	findProfile {
+		id
 		username
 		displayName
 		email
 		avatar
 		bio
+		isVerified
 		isTotpEnabled
 		notificationSettings {
 			siteNotifications
@@ -14,6 +16,9 @@ query FindProfile {
 		stream {
 			serverUrl
 			streamKey
+			isChatEnabled
+			isChatFollowersOnly
+			isChatPremiumFollowersOnly
 		}
 	}
 }

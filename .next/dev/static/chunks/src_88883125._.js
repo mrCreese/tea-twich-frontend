@@ -1930,176 +1930,181 @@ __turbopack_context__.s([
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/compiler-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$tw$2d$merge$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/utils/tw-merge.ts [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$common$2f$Card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/ui/common/Card.tsx [app-client] (ecmascript)");
 ;
 ;
 ;
+;
 function CardContainer(t0) {
-    const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(23);
-    if ($[0] !== "55c79bc7da31e2d787fdf5373a4d78da8dea95adacd3351eda7f2d8fa5336b5a") {
-        for(let $i = 0; $i < 23; $i += 1){
+    const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(24);
+    if ($[0] !== "e0bee8f7ef87a6a5e3ffab6e14fd1ca44137450e3ab3e4f92dc2c9d7209b0344") {
+        for(let $i = 0; $i < 24; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "55c79bc7da31e2d787fdf5373a4d78da8dea95adacd3351eda7f2d8fa5336b5a";
+        $[0] = "e0bee8f7ef87a6a5e3ffab6e14fd1ca44137450e3ab3e4f92dc2c9d7209b0344";
     }
-    const { heading, description, rightContent, children, Icon } = t0;
-    let t1;
+    const { heading, description, rightContent, children, Icon, isRightContentFull: t1 } = t0;
+    const isRightContentFull = t1 === undefined ? false : t1;
+    let t2;
     if ($[1] !== Icon) {
-        t1 = Icon && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        t2 = Icon && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
             className: "bg-foreground rounded-full p-2.5",
             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Icon, {
                 className: "sizw-7 text-secondary"
             }, void 0, false, {
                 fileName: "[project]/src/components/ui/elements/CardContainer.tsx",
-                lineNumber: 29,
+                lineNumber: 33,
                 columnNumber: 68
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/components/ui/elements/CardContainer.tsx",
-            lineNumber: 29,
+            lineNumber: 33,
             columnNumber: 18
         }, this);
         $[1] = Icon;
-        $[2] = t1;
+        $[2] = t2;
     } else {
-        t1 = $[2];
+        t2 = $[2];
     }
-    let t2;
+    let t3;
     if ($[3] !== heading) {
-        t2 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
+        t3 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
             className: "font-semibold tracking-wide",
             children: heading
         }, void 0, false, {
             fileName: "[project]/src/components/ui/elements/CardContainer.tsx",
-            lineNumber: 37,
+            lineNumber: 41,
             columnNumber: 10
         }, this);
         $[3] = heading;
-        $[4] = t2;
+        $[4] = t3;
     } else {
-        t2 = $[4];
+        t3 = $[4];
     }
-    let t3;
+    let t4;
     if ($[5] !== description) {
-        t3 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+        t4 = description && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
             className: "text-muted-foreground max-w-4xl text-sm",
             children: description
         }, void 0, false, {
             fileName: "[project]/src/components/ui/elements/CardContainer.tsx",
-            lineNumber: 45,
-            columnNumber: 10
+            lineNumber: 49,
+            columnNumber: 25
         }, this);
         $[5] = description;
-        $[6] = t3;
+        $[6] = t4;
     } else {
-        t3 = $[6];
-    }
-    let t4;
-    if ($[7] !== t2 || $[8] !== t3) {
-        t4 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: "space-y-1",
-            children: [
-                t2,
-                t3
-            ]
-        }, void 0, true, {
-            fileName: "[project]/src/components/ui/elements/CardContainer.tsx",
-            lineNumber: 53,
-            columnNumber: 10
-        }, this);
-        $[7] = t2;
-        $[8] = t3;
-        $[9] = t4;
-    } else {
-        t4 = $[9];
+        t4 = $[6];
     }
     let t5;
-    if ($[10] !== t1 || $[11] !== t4) {
+    if ($[7] !== t3 || $[8] !== t4) {
         t5 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: "flex flex-row items-center gap-x-4",
+            className: "space-y-1",
             children: [
-                t1,
+                t3,
                 t4
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/ui/elements/CardContainer.tsx",
-            lineNumber: 62,
+            lineNumber: 57,
             columnNumber: 10
         }, this);
-        $[10] = t1;
-        $[11] = t4;
-        $[12] = t5;
+        $[7] = t3;
+        $[8] = t4;
+        $[9] = t5;
     } else {
-        t5 = $[12];
+        t5 = $[9];
     }
     let t6;
-    if ($[13] !== rightContent) {
-        t6 = rightContent && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            children: rightContent
-        }, void 0, false, {
-            fileName: "[project]/src/components/ui/elements/CardContainer.tsx",
-            lineNumber: 71,
-            columnNumber: 26
-        }, this);
-        $[13] = rightContent;
-        $[14] = t6;
-    } else {
-        t6 = $[14];
-    }
-    let t7;
-    if ($[15] !== t5 || $[16] !== t6) {
-        t7 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: "flex items-center justify-between",
+    if ($[10] !== t2 || $[11] !== t5) {
+        t6 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+            className: "flex flex-row items-center gap-x-4",
             children: [
-                t5,
-                t6
+                t2,
+                t5
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/ui/elements/CardContainer.tsx",
-            lineNumber: 79,
+            lineNumber: 66,
             columnNumber: 10
         }, this);
-        $[15] = t5;
-        $[16] = t6;
-        $[17] = t7;
+        $[10] = t2;
+        $[11] = t5;
+        $[12] = t6;
     } else {
-        t7 = $[17];
+        t6 = $[12];
+    }
+    let t7;
+    if ($[13] !== isRightContentFull || $[14] !== rightContent) {
+        t7 = rightContent && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+            className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$tw$2d$merge$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["cn"])(isRightContentFull ? "ml-6 w-full" : ""),
+            children: rightContent
+        }, void 0, false, {
+            fileName: "[project]/src/components/ui/elements/CardContainer.tsx",
+            lineNumber: 75,
+            columnNumber: 26
+        }, this);
+        $[13] = isRightContentFull;
+        $[14] = rightContent;
+        $[15] = t7;
+    } else {
+        t7 = $[15];
     }
     let t8;
-    if ($[18] !== children) {
-        t8 = children && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+    if ($[16] !== t6 || $[17] !== t7) {
+        t8 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+            className: "flex items-center justify-between",
+            children: [
+                t6,
+                t7
+            ]
+        }, void 0, true, {
+            fileName: "[project]/src/components/ui/elements/CardContainer.tsx",
+            lineNumber: 84,
+            columnNumber: 10
+        }, this);
+        $[16] = t6;
+        $[17] = t7;
+        $[18] = t8;
+    } else {
+        t8 = $[18];
+    }
+    let t9;
+    if ($[19] !== children) {
+        t9 = children && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
             className: "mt-4",
             children: children
         }, void 0, false, {
             fileName: "[project]/src/components/ui/elements/CardContainer.tsx",
-            lineNumber: 88,
+            lineNumber: 93,
             columnNumber: 22
         }, this);
-        $[18] = children;
-        $[19] = t8;
+        $[19] = children;
+        $[20] = t9;
     } else {
-        t8 = $[19];
+        t9 = $[20];
     }
-    let t9;
-    if ($[20] !== t7 || $[21] !== t8) {
-        t9 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$common$2f$Card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
+    let t10;
+    if ($[21] !== t8 || $[22] !== t9) {
+        t10 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$common$2f$Card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
             className: "p-4",
             children: [
-                t7,
-                t8
+                t8,
+                t9
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/ui/elements/CardContainer.tsx",
-            lineNumber: 96,
-            columnNumber: 10
+            lineNumber: 101,
+            columnNumber: 11
         }, this);
-        $[20] = t7;
         $[21] = t8;
         $[22] = t9;
+        $[23] = t10;
     } else {
-        t9 = $[22];
+        t10 = $[23];
     }
-    return t9;
+    return t10;
 }
 _c = CardContainer;
 const __TURBOPACK__default__export__ = CardContainer;
@@ -6028,11 +6033,11 @@ var _s = __turbopack_context__.k.signature();
 function ChangeThemeForm() {
     _s();
     const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(21);
-    if ($[0] !== "dcab9839bf000896a79be3e08057b92e422f9140da8293df9f673fae1775946c") {
+    if ($[0] !== "e740752cd68d83f2152ce52b25481d91b8378cc3e099f9072fd4d833d75f0bff") {
         for(let $i = 0; $i < 21; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "dcab9839bf000896a79be3e08057b92e422f9140da8293df9f673fae1775946c";
+        $[0] = "e740752cd68d83f2152ce52b25481d91b8378cc3e099f9072fd4d833d75f0bff";
     }
     const t = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2d$intl$2f$dist$2f$esm$2f$development$2f$react$2d$client$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useTranslations"])("dashboard.settings.appearance.theme");
     const { setTheme, theme } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2d$themes$2f$dist$2f$index$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useTheme"])();
@@ -6079,7 +6084,6 @@ function ChangeThemeForm() {
         t4 = $[7];
     }
     (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])(t3, t4);
-    console.log(form.getValues());
     let t5;
     if ($[8] !== form || $[9] !== setTheme || $[10] !== t) {
         t5 = function onChange(value) {
@@ -6108,7 +6112,7 @@ function ChangeThemeForm() {
                     onChange: onChange
                 }, void 0, false, {
                     fileName: "[project]/src/components/features/user/appearance/ChangeThemeForm.tsx",
-                    lineNumber: 90,
+                    lineNumber: 89,
                     columnNumber: 16
                 }, this);
             }
@@ -6127,7 +6131,7 @@ function ChangeThemeForm() {
             render: t6
         }, void 0, false, {
             fileName: "[project]/src/components/features/user/appearance/ChangeThemeForm.tsx",
-            lineNumber: 101,
+            lineNumber: 100,
             columnNumber: 10
         }, this);
         $[15] = form.control;
@@ -6143,7 +6147,7 @@ function ChangeThemeForm() {
             children: t7
         }, void 0, false, {
             fileName: "[project]/src/components/features/user/appearance/ChangeThemeForm.tsx",
-            lineNumber: 110,
+            lineNumber: 109,
             columnNumber: 10
         }, this);
         $[18] = form;
@@ -6222,11 +6226,11 @@ var _s = __turbopack_context__.k.signature();
 function ChangeNotificationsSettingsForm() {
     _s();
     const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(16);
-    if ($[0] !== "d1c48fb94638e4674e15ba3ca5f791f11e211553c9335c48bf31389215f25ee8") {
+    if ($[0] !== "d144adc2c7b7ff09cf5eb6a63cd6bd91a13199902ec1f374effa0e62bc1a53e6") {
         for(let $i = 0; $i < 16; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "d1c48fb94638e4674e15ba3ca5f791f11e211553c9335c48bf31389215f25ee8";
+        $[0] = "d144adc2c7b7ff09cf5eb6a63cd6bd91a13199902ec1f374effa0e62bc1a53e6";
     }
     const t = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2d$intl$2f$dist$2f$esm$2f$development$2f$react$2d$client$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useTranslations"])("dashboard.settings.notifications");
     const { user, isLoadingProfile, refetch } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$hooks$2f$useCurrent$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"])();
@@ -8214,7 +8218,8 @@ __turbopack_context__.s([
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/compiler-runtime.js [app-client] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$pbe$2f$react$2d$yandex$2d$maps$2f$dist$2f$react$2d$yandex$2d$maps$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/@pbe/react-yandex-maps/dist/react-yandex-maps.esm.js [app-client] (ecmascript)");
+//import { Map, Placemark, YMaps } from '@pbe/react-yandex-maps';
+// cercare alternativa al yandex-map
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2d$intl$2f$dist$2f$esm$2f$development$2f$react$2d$client$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next-intl/dist/esm/development/react-client/index.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$common$2f$Dialog$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/ui/common/Dialog.tsx [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$format$2d$date$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/utils/format-date.ts [app-client] (ecmascript)");
@@ -8224,294 +8229,301 @@ var _s = __turbopack_context__.k.signature();
 ;
 ;
 ;
-;
 function SessionModal(t0) {
     _s();
-    const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(68);
-    if ($[0] !== "f2fffde1c7dcaecb4d3ade52bb1c9e249db01ccd92cd458e460b28a93ae3e543") {
-        for(let $i = 0; $i < 68; $i += 1){
+    const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(56);
+    if ($[0] !== "5dbcc4245b4bc82cd1ba9ec1e349b040a832f1d76fd2b76d2d2dac9ed9f7bc5b") {
+        for(let $i = 0; $i < 56; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "f2fffde1c7dcaecb4d3ade52bb1c9e249db01ccd92cd458e460b28a93ae3e543";
+        $[0] = "5dbcc4245b4bc82cd1ba9ec1e349b040a832f1d76fd2b76d2d2dac9ed9f7bc5b";
     }
     const { session, children } = t0;
     const t = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2d$intl$2f$dist$2f$esm$2f$development$2f$react$2d$client$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useTranslations"])("dashboard.settings.sessions.sessionModal");
     let t1;
-    if ($[1] !== session.metadata.location.latitude || $[2] !== session.metadata.location.longitude) {
-        t1 = [
-            session.metadata.location.latitude,
-            session.metadata.location.longitude
-        ];
-        $[1] = session.metadata.location.latitude;
-        $[2] = session.metadata.location.longitude;
-        $[3] = t1;
-    } else {
-        t1 = $[3];
-    }
-    const center = t1;
-    let t2;
-    if ($[4] !== children) {
-        t2 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$common$2f$Dialog$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["DialogTrigger"], {
+    if ($[1] !== children) {
+        t1 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$common$2f$Dialog$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["DialogTrigger"], {
             render: children
         }, void 0, false, {
             fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-            lineNumber: 37,
+            lineNumber: 28,
             columnNumber: 10
         }, this);
-        $[4] = children;
-        $[5] = t2;
+        $[1] = children;
+        $[2] = t1;
     } else {
-        t2 = $[5];
+        t1 = $[2];
+    }
+    let t2;
+    if ($[3] !== t) {
+        t2 = t("heading");
+        $[3] = t;
+        $[4] = t2;
+    } else {
+        t2 = $[4];
     }
     let t3;
-    if ($[6] !== t) {
-        t3 = t("heading");
-        $[6] = t;
-        $[7] = t3;
-    } else {
-        t3 = $[7];
-    }
-    let t4;
-    if ($[8] !== t3) {
-        t4 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$common$2f$Dialog$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["DialogTitle"], {
+    if ($[5] !== t2) {
+        t3 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$common$2f$Dialog$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["DialogTitle"], {
             className: "text-xl",
-            children: t3
+            children: t2
         }, void 0, false, {
             fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-            lineNumber: 53,
+            lineNumber: 44,
             columnNumber: 10
         }, this);
-        $[8] = t3;
-        $[9] = t4;
+        $[5] = t2;
+        $[6] = t3;
     } else {
-        t4 = $[9];
+        t3 = $[6];
+    }
+    let t4;
+    if ($[7] !== t) {
+        t4 = t("device");
+        $[7] = t;
+        $[8] = t4;
+    } else {
+        t4 = $[8];
     }
     let t5;
-    if ($[10] !== t) {
-        t5 = t("device");
-        $[10] = t;
-        $[11] = t5;
-    } else {
-        t5 = $[11];
-    }
-    let t6;
-    if ($[12] !== t5) {
-        t6 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+    if ($[9] !== t4) {
+        t5 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
             className: "font-medium",
-            children: t5
+            children: t4
+        }, void 0, false, {
+            fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
+            lineNumber: 60,
+            columnNumber: 10
+        }, this);
+        $[9] = t4;
+        $[10] = t5;
+    } else {
+        t5 = $[10];
+    }
+    const t6 = `${session.metadata.device.browser}, ${session.metadata.device.os}`;
+    let t7;
+    if ($[11] !== t6) {
+        t7 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+            className: "text-muted-foreground ml-2",
+            children: t6
         }, void 0, false, {
             fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
             lineNumber: 69,
             columnNumber: 10
         }, this);
-        $[12] = t5;
-        $[13] = t6;
+        $[11] = t6;
+        $[12] = t7;
     } else {
-        t6 = $[13];
+        t7 = $[12];
     }
-    const t7 = `${session.metadata.device.browser}, ${session.metadata.device.os}`;
     let t8;
-    if ($[14] !== t7) {
-        t8 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-            className: "text-muted-foreground ml-2",
-            children: t7
-        }, void 0, false, {
+    if ($[13] !== t5 || $[14] !== t7) {
+        t8 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+            className: "flex items-center",
+            children: [
+                t5,
+                t7
+            ]
+        }, void 0, true, {
             fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-            lineNumber: 78,
+            lineNumber: 77,
             columnNumber: 10
         }, this);
+        $[13] = t5;
         $[14] = t7;
         $[15] = t8;
     } else {
         t8 = $[15];
     }
     let t9;
-    if ($[16] !== t6 || $[17] !== t8) {
-        t9 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: "flex items-center",
-            children: [
-                t6,
-                t8
-            ]
-        }, void 0, true, {
-            fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-            lineNumber: 86,
-            columnNumber: 10
-        }, this);
-        $[16] = t6;
-        $[17] = t8;
-        $[18] = t9;
+    if ($[16] !== t) {
+        t9 = t("location");
+        $[16] = t;
+        $[17] = t9;
     } else {
-        t9 = $[18];
+        t9 = $[17];
     }
     let t10;
-    if ($[19] !== t) {
-        t10 = t("location");
-        $[19] = t;
-        $[20] = t10;
-    } else {
-        t10 = $[20];
-    }
-    let t11;
-    if ($[21] !== t10) {
-        t11 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+    if ($[18] !== t9) {
+        t10 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
             className: "font-medium",
-            children: t10
+            children: t9
+        }, void 0, false, {
+            fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
+            lineNumber: 94,
+            columnNumber: 11
+        }, this);
+        $[18] = t9;
+        $[19] = t10;
+    } else {
+        t10 = $[19];
+    }
+    const t11 = `${session.metadata.location.country}, ${session.metadata.location.city}`;
+    let t12;
+    if ($[20] !== t11) {
+        t12 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+            className: "text-muted-foreground ml-2",
+            children: t11
         }, void 0, false, {
             fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
             lineNumber: 103,
             columnNumber: 11
         }, this);
-        $[21] = t10;
-        $[22] = t11;
+        $[20] = t11;
+        $[21] = t12;
     } else {
-        t11 = $[22];
+        t12 = $[21];
     }
-    const t12 = `${session.metadata.location.country}, ${session.metadata.location.city}`;
     let t13;
-    if ($[23] !== t12) {
-        t13 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-            className: "text-muted-foreground ml-2",
-            children: t12
-        }, void 0, false, {
+    if ($[22] !== t10 || $[23] !== t12) {
+        t13 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+            className: "flex items-center",
+            children: [
+                t10,
+                t12
+            ]
+        }, void 0, true, {
             fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-            lineNumber: 112,
+            lineNumber: 111,
             columnNumber: 11
         }, this);
+        $[22] = t10;
         $[23] = t12;
         $[24] = t13;
     } else {
         t13 = $[24];
     }
     let t14;
-    if ($[25] !== t11 || $[26] !== t13) {
-        t14 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: "flex items-center",
-            children: [
-                t11,
-                t13
-            ]
-        }, void 0, true, {
-            fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-            lineNumber: 120,
-            columnNumber: 11
-        }, this);
-        $[25] = t11;
-        $[26] = t13;
-        $[27] = t14;
+    if ($[25] !== t) {
+        t14 = t("ipAdress");
+        $[25] = t;
+        $[26] = t14;
     } else {
-        t14 = $[27];
+        t14 = $[26];
     }
     let t15;
-    if ($[28] !== t) {
-        t15 = t("ipAdress");
-        $[28] = t;
-        $[29] = t15;
-    } else {
-        t15 = $[29];
-    }
-    let t16;
-    if ($[30] !== t15) {
-        t16 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+    if ($[27] !== t14) {
+        t15 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
             className: "font-medium",
-            children: t15
+            children: t14
+        }, void 0, false, {
+            fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
+            lineNumber: 128,
+            columnNumber: 11
+        }, this);
+        $[27] = t14;
+        $[28] = t15;
+    } else {
+        t15 = $[28];
+    }
+    const t16 = `${session.metadata.ip}`;
+    let t17;
+    if ($[29] !== t16) {
+        t17 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+            className: "text-muted-foreground ml-2",
+            children: t16
         }, void 0, false, {
             fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
             lineNumber: 137,
             columnNumber: 11
         }, this);
-        $[30] = t15;
-        $[31] = t16;
+        $[29] = t16;
+        $[30] = t17;
     } else {
-        t16 = $[31];
+        t17 = $[30];
     }
-    const t17 = `${session.metadata.ip}`;
     let t18;
-    if ($[32] !== t17) {
-        t18 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-            className: "text-muted-foreground ml-2",
-            children: t17
-        }, void 0, false, {
+    if ($[31] !== t15 || $[32] !== t17) {
+        t18 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+            className: "flex items-center",
+            children: [
+                t15,
+                t17
+            ]
+        }, void 0, true, {
             fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-            lineNumber: 146,
+            lineNumber: 145,
             columnNumber: 11
         }, this);
+        $[31] = t15;
         $[32] = t17;
         $[33] = t18;
     } else {
         t18 = $[33];
     }
     let t19;
-    if ($[34] !== t16 || $[35] !== t18) {
-        t19 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+    if ($[34] !== t) {
+        t19 = t("createdAt");
+        $[34] = t;
+        $[35] = t19;
+    } else {
+        t19 = $[35];
+    }
+    let t20;
+    if ($[36] !== t19) {
+        t20 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+            className: "font-medium",
+            children: t19
+        }, void 0, false, {
+            fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
+            lineNumber: 162,
+            columnNumber: 11
+        }, this);
+        $[36] = t19;
+        $[37] = t20;
+    } else {
+        t20 = $[37];
+    }
+    let t21;
+    if ($[38] !== session.createdAt) {
+        t21 = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$format$2d$date$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["formatDate"])(session.createdAt, true);
+        $[38] = session.createdAt;
+        $[39] = t21;
+    } else {
+        t21 = $[39];
+    }
+    let t22;
+    if ($[40] !== t21) {
+        t22 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+            className: "text-muted-foreground ml-2",
+            children: t21
+        }, void 0, false, {
+            fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
+            lineNumber: 178,
+            columnNumber: 11
+        }, this);
+        $[40] = t21;
+        $[41] = t22;
+    } else {
+        t22 = $[41];
+    }
+    let t23;
+    if ($[42] !== t20 || $[43] !== t22) {
+        t23 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
             className: "flex items-center",
             children: [
-                t16,
-                t18
+                t20,
+                t22
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-            lineNumber: 154,
+            lineNumber: 186,
             columnNumber: 11
         }, this);
-        $[34] = t16;
-        $[35] = t18;
-        $[36] = t19;
-    } else {
-        t19 = $[36];
-    }
-    let t20;
-    if ($[37] !== t) {
-        t20 = t("createdAt");
-        $[37] = t;
-        $[38] = t20;
-    } else {
-        t20 = $[38];
-    }
-    let t21;
-    if ($[39] !== t20) {
-        t21 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-            className: "font-medium",
-            children: t20
-        }, void 0, false, {
-            fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-            lineNumber: 171,
-            columnNumber: 11
-        }, this);
-        $[39] = t20;
-        $[40] = t21;
-    } else {
-        t21 = $[40];
-    }
-    let t22;
-    if ($[41] !== session.createdAt) {
-        t22 = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$format$2d$date$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["formatDate"])(session.createdAt, true);
-        $[41] = session.createdAt;
-        $[42] = t22;
-    } else {
-        t22 = $[42];
-    }
-    let t23;
-    if ($[43] !== t22) {
-        t23 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-            className: "text-muted-foreground ml-2",
-            children: t22
-        }, void 0, false, {
-            fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-            lineNumber: 187,
-            columnNumber: 11
-        }, this);
+        $[42] = t20;
         $[43] = t22;
         $[44] = t23;
     } else {
         t23 = $[44];
     }
     let t24;
-    if ($[45] !== t21 || $[46] !== t23) {
+    if ($[45] !== t13 || $[46] !== t18 || $[47] !== t23 || $[48] !== t8) {
         t24 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: "flex items-center",
+            className: "space-y-3",
             children: [
-                t21,
+                t8,
+                t13,
+                t18,
                 t23
             ]
         }, void 0, true, {
@@ -8519,140 +8531,51 @@ function SessionModal(t0) {
             lineNumber: 195,
             columnNumber: 11
         }, this);
-        $[45] = t21;
-        $[46] = t23;
-        $[47] = t24;
+        $[45] = t13;
+        $[46] = t18;
+        $[47] = t23;
+        $[48] = t8;
+        $[49] = t24;
     } else {
-        t24 = $[47];
+        t24 = $[49];
     }
     let t25;
-    if ($[48] !== t14 || $[49] !== t19 || $[50] !== t24 || $[51] !== t9) {
-        t25 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: "space-y-3",
+    if ($[50] !== t24 || $[51] !== t3) {
+        t25 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$common$2f$Dialog$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["DialogContent"], {
             children: [
-                t9,
-                t14,
-                t19,
+                t3,
                 t24
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-            lineNumber: 204,
+            lineNumber: 206,
             columnNumber: 11
         }, this);
-        $[48] = t14;
-        $[49] = t19;
         $[50] = t24;
-        $[51] = t9;
+        $[51] = t3;
         $[52] = t25;
     } else {
         t25 = $[52];
     }
     let t26;
-    if ($[53] === Symbol.for("react.memo_cache_sentinel")) {
-        t26 = {
-            width: "100%",
-            height: "300px"
-        };
-        $[53] = t26;
-    } else {
-        t26 = $[53];
-    }
-    let t27;
-    if ($[54] !== center) {
-        t27 = {
-            center,
-            zoom: 11
-        };
-        $[54] = center;
-        $[55] = t27;
-    } else {
-        t27 = $[55];
-    }
-    let t28;
-    if ($[56] !== center) {
-        t28 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$pbe$2f$react$2d$yandex$2d$maps$2f$dist$2f$react$2d$yandex$2d$maps$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Placemark"], {
-            geometry: center
-        }, void 0, false, {
-            fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-            lineNumber: 236,
-            columnNumber: 11
-        }, this);
-        $[56] = center;
-        $[57] = t28;
-    } else {
-        t28 = $[57];
-    }
-    let t29;
-    if ($[58] !== t27 || $[59] !== t28) {
-        t29 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$pbe$2f$react$2d$yandex$2d$maps$2f$dist$2f$react$2d$yandex$2d$maps$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["YMaps"], {
-            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                style: t26,
-                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$pbe$2f$react$2d$yandex$2d$maps$2f$dist$2f$react$2d$yandex$2d$maps$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Map"], {
-                    defaultState: t27,
-                    width: "100%",
-                    height: "100%",
-                    children: t28
-                }, void 0, false, {
-                    fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-                    lineNumber: 244,
-                    columnNumber: 35
-                }, this)
-            }, void 0, false, {
-                fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-                lineNumber: 244,
-                columnNumber: 18
-            }, this)
-        }, void 0, false, {
-            fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-            lineNumber: 244,
-            columnNumber: 11
-        }, this);
-        $[58] = t27;
-        $[59] = t28;
-        $[60] = t29;
-    } else {
-        t29 = $[60];
-    }
-    let t30;
-    if ($[61] !== t25 || $[62] !== t29 || $[63] !== t4) {
-        t30 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$common$2f$Dialog$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["DialogContent"], {
+    if ($[53] !== t1 || $[54] !== t25) {
+        t26 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$common$2f$Dialog$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Dialog"], {
             children: [
-                t4,
-                t25,
-                t29
+                t1,
+                t25
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-            lineNumber: 253,
+            lineNumber: 215,
             columnNumber: 11
         }, this);
-        $[61] = t25;
-        $[62] = t29;
-        $[63] = t4;
-        $[64] = t30;
+        $[53] = t1;
+        $[54] = t25;
+        $[55] = t26;
     } else {
-        t30 = $[64];
+        t26 = $[55];
     }
-    let t31;
-    if ($[65] !== t2 || $[66] !== t30) {
-        t31 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$common$2f$Dialog$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Dialog"], {
-            children: [
-                t2,
-                t30
-            ]
-        }, void 0, true, {
-            fileName: "[project]/src/components/features/user/sessions/SessionModal.tsx",
-            lineNumber: 263,
-            columnNumber: 11
-        }, this);
-        $[65] = t2;
-        $[66] = t30;
-        $[67] = t31;
-    } else {
-        t31 = $[67];
-    }
-    return t31;
+    return t26;
 }
 _s(SessionModal, "h6+q2O3NJKPY5uL0BIJGLIanww8=", false, function() {
     return [

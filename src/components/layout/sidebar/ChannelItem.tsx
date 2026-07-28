@@ -35,7 +35,7 @@ function ChannelItem({ channel }: ChannelItemProps) {
 			>
 				<ChannelAvatar
 					channel={channel}
-					isLive={channel.stream.isLive}
+					isLive={channel.stream?.isLive}
 				/>
 			</Link>
 		</Hint>
@@ -52,11 +52,11 @@ function ChannelItem({ channel }: ChannelItemProps) {
 				<ChannelAvatar
 					size={'sm'}
 					channel={channel}
-					isLive={channel.stream.isLive}
+					isLive={channel.stream?.isLive}
 				/>
 				<h2 className='truncate pr-2 pl-3'>{channel.username}</h2>
 				{channel.isVerified && <ChannelVerified size={'sm'} />}
-				{channel.stream.isLive && (
+				{channel.stream?.isLive && (
 					<div className='absolute right-5'>
 						<LiveBadge />
 					</div>

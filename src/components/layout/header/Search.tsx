@@ -2,21 +2,25 @@
 
 import { SearchIcon } from 'lucide-react';
 import { useTranslations } from 'next-intl';
-import { useRouter } from 'next/navigation';
-import { type SubmitEvent, useState } from 'react';
+import { useRouter, useSearchParams } from 'next/navigation';
+import { type SubmitEvent, useEffect, useState } from 'react';
 
 import { Button } from '@/components/ui/common/Button';
 import { Input } from '@/components/ui/common/Input';
 
 import { STREAMS_LINK } from '@/libs/constants/links.constant';
 
-import createUrl from '@/utils/create-url';
-
 export default function Search() {
 	const t = useTranslations('layout.search');
 
+	const searchParams = useSearchParams();
 	const [searchTerm, setSearchTerm] = useState<string>('');
 	const router = useRouter();
+
+	useEffect(() => {
+		const currentTerm = searchParams.get('searchTerm')?.trim() ?? '';
+		setSearchTerm(currentTerm);
+	}, [searchParams]);
 
 	function onSubmit(e: SubmitEvent<HTMLFormElement>) {
 		e.preventDefault();

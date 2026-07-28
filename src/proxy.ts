@@ -16,7 +16,6 @@ export default function proxy(request: NextRequest) {
 	const isAuthRoute = nextUrl.pathname.startsWith(ACCOUNT_LINK);
 	const isDeactivateRoute = nextUrl.pathname === DEACTIVATE_LINK;
 	const isDashboardRoute = nextUrl.pathname.startsWith(DASHBOARD_LINK);
-
 	if (!session && isDashboardRoute) {
 		return NextResponse.redirect(new URL(LOGIN_LINK, url));
 	}

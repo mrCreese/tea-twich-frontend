@@ -15,7 +15,7 @@ export const KEYS_LINK: string = DASHBOARD_LINK + '/keys';
 export const CHAT_LINK: string = DASHBOARD_LINK + '/chat';
 export const FOLLOWERS_LINK: string = DASHBOARD_LINK + '/followers';
 export const SPONSORS_LINK: string = DASHBOARD_LINK + '/sponsors';
-export const PREMIUM_LINK: string = DASHBOARD_LINK + '/premium';
+export const PREMIUM_LINK: string = DASHBOARD_LINK + '/plans';
 export const TRANSACTIONS_LINK: string = DASHBOARD_LINK + '/transactions';
 
 export const TELEGRAM_BOT = 'https://t.me/teastreamcreese_bot?start=';

@@ -1,4 +1,5 @@
-import { Map, Placemark, YMaps } from '@pbe/react-yandex-maps';
+//import { Map, Placemark, YMaps } from '@pbe/react-yandex-maps';
+// cercare alternativa al yandex-map
 import { useTranslations } from 'next-intl';
 import { ReactElement } from 'react';
 
@@ -55,7 +56,7 @@ export default function SessionModal({ session, children }: Props) {
 						</span>
 					</div>
 				</div>
-				<YMaps>
+				{/* 		<YMaps>
 					<div style={{ width: '100%', height: '300px' }}>
 						<Map
 							defaultState={{ center, zoom: 11 }}
@@ -65,7 +66,7 @@ export default function SessionModal({ session, children }: Props) {
 							<Placemark geometry={center} />
 						</Map>
 					</div>
-				</YMaps>
+				</YMaps> */}
 			</DialogContent>
 		</Dialog>
 	);

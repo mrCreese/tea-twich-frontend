@@ -44,6 +44,86 @@
 		},
 		"search": { "placeholder": "Search" }
 	},
+	"home": {
+		"streamsHeading": "Channels You Might Like",
+		"categoriesHeading": "Categories You Might Like"
+	},
+	"categories": {
+		"heading": "Categories",
+		"overview": { "heading": "Streams for this category" }
+	},
+	"streams": { "heading": "Streams", "searchHeading": "Search by query" },
+	"stream": {
+		"video": {
+			"offline": "is offline",
+			"loading": "Connecting...",
+			"player": {
+				"volume": "Volume",
+				"fullscreen": {
+					"open": "fullscreen",
+					"exit": "Exit Fullscreen"
+				}
+			}
+		},
+		"info": { "viewers": "viewers", "offline": "Offline" },
+		"actions": {
+			"follow": {
+				"confirmUnfollowHeading": "Unfollow",
+				"confirmUnfollowMessage": "You will no longer receive notifications from this channel and it will disappear from your followed list",
+				"unfollowButton": "Unfollow",
+				"followButton": "Follow",
+				"successFollowMessage": "You have successefully followed",
+				"errorFollowMessage": "Error while following",
+				"successUnfollowMessage": "You have successefully unfollowed",
+				"errorUnfollowMessage": "Error while unfollowing"
+			},
+			"support": {
+				"alreadySponsor": "You are already a sponsor",
+				"supportAuthor": "Support the author",
+				"perMonth": "per month",
+				"choose": "Choose",
+				"errorMessage": "Error while creating payment"
+			},
+			"share": { "heading": "Share" }
+		},
+		"aboutChannel": {
+			"heading": "About",
+			"followersCount": "followers",
+			"noDescription": "Description not provided"
+		},
+		"sponsors": { "heading": "Channel Sponsors" },
+		"chat": {
+			"heading": "Chat",
+			"unavailable": "Chat unavailable",
+			"unavailableMessage": "Chat is unavailable while there is no stream on the channel. Pleasecheck backLater!",
+			"loading": "Connecting...",
+			"info": {
+				"authRequired": "Authorization required",
+				"chatDisabled": "Chat disabled",
+				"premiumFollowersOnly": "For sponsors only",
+				"followersOnly": "For followers only"
+			},
+			"sendMessage": {
+				"placeholder": "Send a message",
+				"emojiPlaceholder": "Search",
+				"errorMessage": "Error while sending message"
+			}
+		}
+	},
+	"success": {
+		"heading": "Payment Successfull!",
+		"details": {
+			"heading": "Sponsorship details:",
+			"price": "Price:",
+			"duration": "Periodo:",
+			"channel": "Channel:",
+			"month": "Month"
+		},
+		"congratulations": "You now have access to the channel's premium content!",
+		"backToHome": "Back to Home",
+		"backToChannel": "Back to Channel",
+		"support": "If you have any questions, contact our support"
+	},
 	"auth": {
 		"register": {
 			"heading": "Register on TeaStreamCreese",
@@ -313,7 +393,7 @@
 				"description": "Generate a URL and key for streaming"
 			},
 			"url": { "heading": "URL" },
-			"key": { "heading": "Stream Key" },
+			"key": { "heading": "KEY" },
 			"instructionModal": {
 				"trigger": "Instruction",
 				"heading": "🛠️ OBS Setup Guide for Live Streaming 🛠️",
@@ -348,10 +428,105 @@
 				"trigger": "Generate Keys",
 				"heading": "Generate Keys",
 				"ingressTypeLabel": "Connection Type",
+				"incressTypePlaceholder": "Select connection type",
 				"ingressTypeDescription": "Select RTMP for classic broadcasting or WHIP foe WebRTC connections",
 				"submitButton": "Generate",
 				"successMessage": "Ingress created",
 				"errorMessage": "Error creating ingress"
+			}
+		},
+		"chat": {
+			"header": {
+				"heading": "Chat Settings",
+				"description": "Here you can manage your chat settings"
+			},
+			"isChatEnabled": {
+				"heading": "Enable Chat",
+				"description": "if you enable chat, viewers will be able to send message in the chat durring your broadcast"
+			},
+			"isChatFollowersOnly": {
+				"heading": "Follower-Only Chat",
+				"description": "If you enable this settings, only your followers will be able to send messages in the chat"
+			},
+			"isChatPremiumFollowersOnly": {
+				"heading": "Premium Followers_Only chat",
+				"description": "If you enable this settings, only premium followers will be able to send messages inthe chat"
+			},
+			"successMessage": "Chat settings  update successefully",
+			"errorMessage": "Error updating chat setttings"
+		},
+		"followers": {
+			"header": {
+				"heading": "Followers",
+				"description": "Here is A list of all your followers"
+			},
+			"columns": {
+				"date": "Date",
+				"user": "User",
+				"actions": "Actions",
+				"viewChannel": "View channel"
+			}
+		},
+		"sponsors": {
+			"header": {
+				"heading": "Sponsors",
+				"description": "Here is a list of all your sponsors"
+			},
+			"columns": {
+				"date": "Expiration Date",
+				"user": "User",
+				"actions": "Actions",
+				"viewChannel": "View channel"
+			}
+		},
+		"plans": {
+			"header": {
+				"heading": "Premium Plans",
+				"description": "Here is the list of premium plans for your channel"
+			},
+			"alert": {
+				"heading": "Channel verification required",
+				"description": "To create premium plans, yuor channel must be verified. You only need 10 subscribers to get the checkmark and unlock access to this feature"
+			},
+			"createForm": {
+				"trigger": "Create plan",
+				"heading": "Create plan",
+				"titleLabel": "Title",
+				"titlePlaceholder": "Premium subscription for the channel",
+				"titleDescription": "Enter the name of your plan. This name will br displayed to yor subscribers",
+				"descriptionLabel": "Description",
+				"descriptionPlaceholder": "Describe what your plan includes",
+				"descriptionDescription": "Describe what your plan includes. Thi will help your subscribers understand the benefits of the subscription",
+				"priceLabel": "Price",
+				"priceDescription": "Specify the price of your plan in currency. This is the amount ussers will pay for the subscription",
+				"submitButton": "Create",
+				"successMessage": "Premium Plan created",
+				"errorMessage": "Error while creating the plan"
+			},
+			"columns": {
+				"date": "Creation Date",
+				"title": "Title",
+				"price": "Price",
+				"actions": "Actions",
+				"remove": "Delete",
+				"successMessage": "Plan successfully removed",
+				"errorMessage": "Errorr while removing the plan"
+			}
+		},
+		"transactions": {
+			"header": {
+				"heading": "Transactions",
+				"description": "Here are the transactions related to channel sponsorship"
+			},
+
+			"columns": {
+				"date": "Creation Date",
+				"status": "Status",
+				"success": "Successfull",
+				"pending": "Pending",
+				"failed": "Failed",
+				"expired": "Expired",
+				"amount": "Amount"
 			}
 		}
 	},
@@ -360,6 +535,12 @@
 		"components": {
 			"liveBadge": { "text": "In diretta" },
 			"confirmModal": { "cancel": "Cancel", "continue": "Continue" }
+		},
+		"copyButton": { "successMessage": "Copied" },
+		"dataTable": { "notFound": "Nothing found" },
+		"emptyState": {
+			"heading": "Nothing Found",
+			"text": "We've searched every corner of uor site, but unfortunately, nothing was found for your request. Maybe you could try something else?"
 		}
 	},
 	"utils": {

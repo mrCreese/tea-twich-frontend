@@ -148,7 +148,8 @@ const buttonVariants = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_
         },
         size: {
             default: 'h-10 px-5 py-2 rounded-full',
-            icon: 'size-10 rounded-full'
+            icon: 'size-10 rounded-full',
+            lgIcon: 'size-14 rounded-full'
         }
     },
     defaultVariants: {
@@ -170,7 +171,7 @@ function Button({ className, variant, size, asChild = false, ...props }) {
         ...props
     }, void 0, false, {
         fileName: "[project]/src/components/ui/common/Button.tsx",
-        lineNumber: 39,
+        lineNumber: 40,
         columnNumber: 3
     }, this);
 }
@@ -271,7 +272,7 @@ const KEYS_LINK = DASHBOARD_LINK + '/keys';
 const CHAT_LINK = DASHBOARD_LINK + '/chat';
 const FOLLOWERS_LINK = DASHBOARD_LINK + '/followers';
 const SPONSORS_LINK = DASHBOARD_LINK + '/sponsors';
-const PREMIUM_LINK = DASHBOARD_LINK + '/premium';
+const PREMIUM_LINK = DASHBOARD_LINK + '/plans';
 const TRANSACTIONS_LINK = DASHBOARD_LINK + '/transactions';
 const TELEGRAM_BOT = 'https://t.me/teastreamcreese_bot?start=';
 }),
@@ -721,7 +722,7 @@ function ChannelAvatar({ size, channel, isLive }) {
                     columnNumber: 5
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$common$2f$Avatar$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["AvatarFallback"], {
-                    className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$tw$2d$merge$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])(size === 'xl' && 'text-4xl'),
+                    className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$tw$2d$merge$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])(size === 'xl' && 'text-4xl', size === 'lg' && 'text-2xl'),
                     children: channel.username?.[0]
                 }, void 0, false, {
                     fileName: "[project]/src/components/ui/elements/ChannelAvatar.tsx",
@@ -745,6 +746,8 @@ function ChannelAvatar({ size, channel, isLive }) {
 "use strict";
 
 __turbopack_context__.s([
+    "ChangeChatSettingsDocument",
+    ()=>ChangeChatSettingsDocument,
     "ChangeEmailDocument",
     ()=>ChangeEmailDocument,
     "ChangeNotificationsSettingsDocument",
@@ -755,10 +758,16 @@ __turbopack_context__.s([
     ()=>ChangeProfileAvatarDocument,
     "ChangeProfileInfoDocument",
     ()=>ChangeProfileInfoDocument,
+    "ChatMessageAddedDocument",
+    ()=>ChatMessageAddedDocument,
     "ClearSessionCookieDocument",
     ()=>ClearSessionCookieDocument,
+    "CreateIngressDocument",
+    ()=>CreateIngressDocument,
     "CreateSocialLinkDocument",
     ()=>CreateSocialLinkDocument,
+    "CreateSponsorShipPlanDocument",
+    ()=>CreateSponsorShipPlanDocument,
     "CreateUserDocument",
     ()=>CreateUserDocument,
     "DeactivateAccountDocument",
@@ -767,26 +776,58 @@ __turbopack_context__.s([
     ()=>DisableTotpDocument,
     "EnableTotpDocument",
     ()=>EnableTotpDocument,
+    "FindAllCategoriesDocument",
+    ()=>FindAllCategoriesDocument,
+    "FindAllStreamsDocument",
+    ()=>FindAllStreamsDocument,
+    "FindCategoryBySlugDocument",
+    ()=>FindCategoryBySlugDocument,
+    "FindChannelByUsernameDocument",
+    ()=>FindChannelByUsernameDocument,
+    "FindChatMessagesByStreamDocument",
+    ()=>FindChatMessagesByStreamDocument,
     "FindCurrentSessionDocument",
     ()=>FindCurrentSessionDocument,
+    "FindMyFollowersDocument",
+    ()=>FindMyFollowersDocument,
+    "FindMyFollowingsDocument",
+    ()=>FindMyFollowingsDocument,
+    "FindMySponsorsDocument",
+    ()=>FindMySponsorsDocument,
+    "FindMySponsorshipPlansDocument",
+    ()=>FindMySponsorshipPlansDocument,
+    "FindMyTransactionsDocument",
+    ()=>FindMyTransactionsDocument,
     "FindNotificationsByUserDocument",
     ()=>FindNotificationsByUserDocument,
     "FindNotificationsUnreadCountDocument",
     ()=>FindNotificationsUnreadCountDocument,
     "FindProfileDocument",
     ()=>FindProfileDocument,
+    "FindRandomCategoriesDocument",
+    ()=>FindRandomCategoriesDocument,
+    "FindRandomStreamsDocument",
+    ()=>FindRandomStreamsDocument,
     "FindRecommendedChannelsDocument",
     ()=>FindRecommendedChannelsDocument,
     "FindSessionsByUserDocument",
     ()=>FindSessionsByUserDocument,
     "FindSocialLinksDocument",
     ()=>FindSocialLinksDocument,
+    "FindSponsorsByChannelDocument",
+    ()=>FindSponsorsByChannelDocument,
+    "FollowChannelDocument",
+    ()=>FollowChannelDocument,
+    "GenerateStreamTokenDocument",
+    ()=>GenerateStreamTokenDocument,
     "GenerateTotpSecretDocument",
     ()=>GenerateTotpSecretDocument,
     "LoginUserDocument",
     ()=>LoginUserDocument,
     "LogoutUserDocument",
     ()=>LogoutUserDocument,
+    "MakePaymentDocument",
+    ()=>MakePaymentDocument,
     "NewPasswordDocument",
     ()=>NewPasswordDocument,
     "NotificationType",
@@ -797,16 +838,24 @@ __turbopack_context__.s([
     ()=>RemoveSessionDocument,
     "RemoveSocialLinkDocument",
     ()=>RemoveSocialLinkDocument,
+    "RemoveSponsorShipPlanDocument",
+    ()=>RemoveSponsorShipPlanDocument,
     "ReorderSocialLinksDocument",
     ()=>ReorderSocialLinksDocument,
     "ResetPasswordDocument",
     ()=>ResetPasswordDocument,
+    "SendChatMessageDocument",
+    ()=>SendChatMessageDocument,
     "TransactionStatus",
     ()=>TransactionStatus,
+    "UnfollowChannelDocument",
+    ()=>UnfollowChannelDocument,
     "UpdateSocialLinkDocument",
     ()=>UpdateSocialLinkDocument,
     "VerifyAccountDocument",
     ()=>VerifyAccountDocument,
+    "useChangeChatSettingsMutation",
+    ()=>useChangeChatSettingsMutation,
     "useChangeEmailMutation",
     ()=>useChangeEmailMutation,
     "useChangeNotificationsSettingsMutation",
@@ -817,10 +866,16 @@ __turbopack_context__.s([
     ()=>useChangeProfileAvatarMutation,
     "useChangeProfileInfoMutation",
     ()=>useChangeProfileInfoMutation,
+    "useChatMessageAddedSubscription",
+    ()=>useChatMessageAddedSubscription,
     "useClearSessionCookieMutation",
     ()=>useClearSessionCookieMutation,
+    "useCreateIngressMutation",
+    ()=>useCreateIngressMutation,
     "useCreateSocialLinkMutation",
     ()=>useCreateSocialLinkMutation,
+    "useCreateSponsorShipPlanMutation",
+    ()=>useCreateSponsorShipPlanMutation,
     "useCreateUserMutation",
     ()=>useCreateUserMutation,
     "useDeactivateAccountMutation",
@@ -829,12 +884,72 @@ __turbopack_context__.s([
     ()=>useDisableTotpMutation,
     "useEnableTotpMutation",
     ()=>useEnableTotpMutation,
+    "useFindAllCategoriesLazyQuery",
+    ()=>useFindAllCategoriesLazyQuery,
+    "useFindAllCategoriesQuery",
+    ()=>useFindAllCategoriesQuery,
+    "useFindAllCategoriesSuspenseQuery",
+    ()=>useFindAllCategoriesSuspenseQuery,
+    "useFindAllStreamsLazyQuery",
+    ()=>useFindAllStreamsLazyQuery,
+    "useFindAllStreamsQuery",
+    ()=>useFindAllStreamsQuery,
+    "useFindAllStreamsSuspenseQuery",
+    ()=>useFindAllStreamsSuspenseQuery,
+    "useFindCategoryBySlugLazyQuery",
+    ()=>useFindCategoryBySlugLazyQuery,
+    "useFindCategoryBySlugQuery",
+    ()=>useFindCategoryBySlugQuery,
+    "useFindCategoryBySlugSuspenseQuery",
+    ()=>useFindCategoryBySlugSuspenseQuery,
+    "useFindChannelByUsernameLazyQuery",
+    ()=>useFindChannelByUsernameLazyQuery,
+    "useFindChannelByUsernameQuery",
+    ()=>useFindChannelByUsernameQuery,
+    "useFindChannelByUsernameSuspenseQuery",
+    ()=>useFindChannelByUsernameSuspenseQuery,
+    "useFindChatMessagesByStreamLazyQuery",
+    ()=>useFindChatMessagesByStreamLazyQuery,
+    "useFindChatMessagesByStreamQuery",
+    ()=>useFindChatMessagesByStreamQuery,
+    "useFindChatMessagesByStreamSuspenseQuery",
+    ()=>useFindChatMessagesByStreamSuspenseQuery,
     "useFindCurrentSessionLazyQuery",
     ()=>useFindCurrentSessionLazyQuery,
     "useFindCurrentSessionQuery",
     ()=>useFindCurrentSessionQuery,
     "useFindCurrentSessionSuspenseQuery",
     ()=>useFindCurrentSessionSuspenseQuery,
+    "useFindMyFollowersLazyQuery",
+    ()=>useFindMyFollowersLazyQuery,
+    "useFindMyFollowersQuery",
+    ()=>useFindMyFollowersQuery,
+    "useFindMyFollowersSuspenseQuery",
+    ()=>useFindMyFollowersSuspenseQuery,
+    "useFindMyFollowingsLazyQuery",
+    ()=>useFindMyFollowingsLazyQuery,
+    "useFindMyFollowingsQuery",
+    ()=>useFindMyFollowingsQuery,
+    "useFindMyFollowingsSuspenseQuery",
+    ()=>useFindMyFollowingsSuspenseQuery,
+    "useFindMySponsorsLazyQuery",
+    ()=>useFindMySponsorsLazyQuery,
+    "useFindMySponsorsQuery",
+    ()=>useFindMySponsorsQuery,
+    "useFindMySponsorsSuspenseQuery",
+    ()=>useFindMySponsorsSuspenseQuery,
+    "useFindMySponsorshipPlansLazyQuery",
+    ()=>useFindMySponsorshipPlansLazyQuery,
+    "useFindMySponsorshipPlansQuery",
+    ()=>useFindMySponsorshipPlansQuery,
+    "useFindMySponsorshipPlansSuspenseQuery",
+    ()=>useFindMySponsorshipPlansSuspenseQuery,
+    "useFindMyTransactionsLazyQuery",
+    ()=>useFindMyTransactionsLazyQuery,
+    "useFindMyTransactionsQuery",
+    ()=>useFindMyTransactionsQuery,
+    "useFindMyTransactionsSuspenseQuery",
+    ()=>useFindMyTransactionsSuspenseQuery,
     "useFindNotificationsByUserLazyQuery",
     ()=>useFindNotificationsByUserLazyQuery,
     "useFindNotificationsByUserQuery",
@@ -853,6 +968,18 @@ __turbopack_context__.s([
     ()=>useFindProfileQuery,
     "useFindProfileSuspenseQuery",
     ()=>useFindProfileSuspenseQuery,
+    "useFindRandomCategoriesLazyQuery",
+    ()=>useFindRandomCategoriesLazyQuery,
+    "useFindRandomCategoriesQuery",
+    ()=>useFindRandomCategoriesQuery,
+    "useFindRandomCategoriesSuspenseQuery",
+    ()=>useFindRandomCategoriesSuspenseQuery,
+    "useFindRandomStreamsLazyQuery",
+    ()=>useFindRandomStreamsLazyQuery,
+    "useFindRandomStreamsQuery",
+    ()=>useFindRandomStreamsQuery,
+    "useFindRandomStreamsSuspenseQuery",
+    ()=>useFindRandomStreamsSuspenseQuery,
     "useFindRecommendedChannelsLazyQuery",
     ()=>useFindRecommendedChannelsLazyQuery,
     "useFindRecommendedChannelsQuery",
@@ -871,6 +998,16 @@ __turbopack_context__.s([
     ()=>useFindSocialLinksQuery,
     "useFindSocialLinksSuspenseQuery",
     ()=>useFindSocialLinksSuspenseQuery,
+    "useFindSponsorsByChannelLazyQuery",
+    ()=>useFindSponsorsByChannelLazyQuery,
+    "useFindSponsorsByChannelQuery",
+    ()=>useFindSponsorsByChannelQuery,
+    "useFindSponsorsByChannelSuspenseQuery",
+    ()=>useFindSponsorsByChannelSuspenseQuery,
+    "useFollowChannelMutation",
+    ()=>useFollowChannelMutation,
+    "useGenerateStreamTokenMutation",
+    ()=>useGenerateStreamTokenMutation,
     "useGenerateTotpSecretLazyQuery",
     ()=>useGenerateTotpSecretLazyQuery,
     "useGenerateTotpSecretQuery",
@@ -881,6 +1018,8 @@ __turbopack_context__.s([
     ()=>useLoginUserMutation,
     "useLogoutUserMutation",
     ()=>useLogoutUserMutation,
+    "useMakePaymentMutation",
+    ()=>useMakePaymentMutation,
     "useNewPasswordMutation",
     ()=>useNewPasswordMutation,
     "useRemoveProfileAvatarMutation",
@@ -889,10 +1028,16 @@ __turbopack_context__.s([
     ()=>useRemoveSessionMutation,
     "useRemoveSocialLinkMutation",
     ()=>useRemoveSocialLinkMutation,
+    "useRemoveSponsorShipPlanMutation",
+    ()=>useRemoveSponsorShipPlanMutation,
     "useReorderSocialLinksMutation",
     ()=>useReorderSocialLinksMutation,
     "useResetPasswordMutation",
     ()=>useResetPasswordMutation,
+    "useSendChatMessageMutation",
+    ()=>useSendChatMessageMutation,
+    "useUnfollowChannelMutation",
+    ()=>useUnfollowChannelMutation,
     "useUpdateSocialLinkMutation",
     ()=>useUpdateSocialLinkMutation,
     "useVerifyAccountMutation",
@@ -904,6 +1049,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/@apollo/client/react/hooks/useLazyQuery.js [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/@apollo/client/react/hooks/constants.js [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/@apollo/client/react/hooks/useSuspenseQuery.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSubscription$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/@apollo/client/react/hooks/useSubscription.js [app-ssr] (ecmascript)");
 ;
 ;
 const defaultOptions = {};
@@ -1017,6 +1163,120 @@ function useVerifyAccountMutation(baseOptions) {
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMutation"](VerifyAccountDocument, options);
+}
+const ChangeChatSettingsDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
+    mutation ChangeChatSettings($data: ChangeChatSettingsInput!) {
+  changeChatSettings(data: $data)
+}
+    `;
+function useChangeChatSettingsMutation(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMutation"](ChangeChatSettingsDocument, options);
+}
+const SendChatMessageDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
+    mutation SendChatMessage($data: SendMessageInput!) {
+  sendMessage(data: $data) {
+    streamId
+  }
+}
+    `;
+function useSendChatMessageMutation(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMutation"](SendChatMessageDocument, options);
+}
+const FollowChannelDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
+    mutation FollowChannel($channelId: String!) {
+  followChannel(channelId: $channelId)
+}
+    `;
+function useFollowChannelMutation(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMutation"](FollowChannelDocument, options);
+}
+const UnfollowChannelDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
+    mutation UnfollowChannel($channelId: String!) {
+  unfollowChannel(channelId: $channelId)
+}
+    `;
+function useUnfollowChannelMutation(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMutation"](UnfollowChannelDocument, options);
+}
+const CreateSponsorShipPlanDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
+    mutation CreateSponsorShipPlan($data: CreatePlanInput!) {
+  createSponsorshipPlan(data: $data)
+}
+    `;
+function useCreateSponsorShipPlanMutation(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMutation"](CreateSponsorShipPlanDocument, options);
+}
+const RemoveSponsorShipPlanDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
+    mutation RemoveSponsorShipPlan($planId: String!) {
+  removeSponsorshipPlan(planId: $planId)
+}
+    `;
+function useRemoveSponsorShipPlanMutation(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMutation"](RemoveSponsorShipPlanDocument, options);
+}
+const MakePaymentDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
+    mutation MakePayment($planId: String!) {
+  makePayment(planId: $planId) {
+    url
+  }
+}
+    `;
+function useMakePaymentMutation(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMutation"](MakePaymentDocument, options);
+}
+const CreateIngressDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
+    mutation CreateIngress($ingressType: Float!) {
+  createIngress(ingressType: $ingressType)
+}
+    `;
+function useCreateIngressMutation(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMutation"](CreateIngressDocument, options);
+}
+const GenerateStreamTokenDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
+    mutation GenerateStreamToken($data: GenerateStreamTokenInput!) {
+  generateStreamToken(data: $data) {
+    token
+  }
+}
+    `;
+function useGenerateStreamTokenMutation(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMutation"](GenerateStreamTokenDocument, options);
 }
 const ChangeEmailDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
     mutation ChangeEmail($data: ChangeEmailInput!) {
@@ -1192,6 +1452,168 @@ function useUpdateSocialLinkMutation(baseOptions) {
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMutation"](UpdateSocialLinkDocument, options);
 }
+const FindAllCategoriesDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
+    query FindAllCategories {
+  findAllCategories {
+    title
+    slug
+    thumbnailUrl
+  }
+}
+    `;
+function useFindAllCategoriesQuery(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useQuery"](FindAllCategoriesDocument, options);
+}
+function useFindAllCategoriesLazyQuery(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useLazyQuery"](FindAllCategoriesDocument, options);
+}
+function useFindAllCategoriesSuspenseQuery(baseOptions) {
+    const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindAllCategoriesDocument, options);
+}
+const FindCategoryBySlugDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
+    query FindCategoryBySlug($slug: String!) {
+  findCategoryBySlug(slug: $slug) {
+    title
+    thumbnailUrl
+    description
+    streams {
+      title
+      thumbnailUrl
+      isLive
+      user {
+        username
+        avatar
+        isVerified
+      }
+      category {
+        title
+        slug
+      }
+    }
+  }
+}
+    `;
+function useFindCategoryBySlugQuery(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useQuery"](FindCategoryBySlugDocument, options);
+}
+function useFindCategoryBySlugLazyQuery(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useLazyQuery"](FindCategoryBySlugDocument, options);
+}
+function useFindCategoryBySlugSuspenseQuery(baseOptions) {
+    const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindCategoryBySlugDocument, options);
+}
+const FindRandomCategoriesDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
+    query FindRandomCategories {
+  findRandomCategories {
+    title
+    slug
+    thumbnailUrl
+  }
+}
+    `;
+function useFindRandomCategoriesQuery(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useQuery"](FindRandomCategoriesDocument, options);
+}
+function useFindRandomCategoriesLazyQuery(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useLazyQuery"](FindRandomCategoriesDocument, options);
+}
+function useFindRandomCategoriesSuspenseQuery(baseOptions) {
+    const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindRandomCategoriesDocument, options);
+}
+const FindChannelByUsernameDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
+    query FindChannelByUsername($username: String!) {
+  findChannelByUsername(username: $username) {
+    id
+    displayName
+    username
+    avatar
+    isVerified
+    bio
+    socialLinks {
+      title
+      url
+    }
+    stream {
+      id
+      title
+      thumbnailUrl
+      isLive
+      isChatEnabled
+      isChatFollowersOnly
+      isChatPremiumFollowersOnly
+      category {
+        title
+      }
+    }
+    sponsrshipPlans {
+      id
+      title
+      description
+      price
+    }
+    followings {
+      id
+    }
+  }
+}
+    `;
+function useFindChannelByUsernameQuery(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useQuery"](FindChannelByUsernameDocument, options);
+}
+function useFindChannelByUsernameLazyQuery(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useLazyQuery"](FindChannelByUsernameDocument, options);
+}
+function useFindChannelByUsernameSuspenseQuery(baseOptions) {
+    const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindChannelByUsernameDocument, options);
+}
 const FindRecommendedChannelsDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
     query FindRecommendedChannels {
   findRecommendedChannels {
@@ -1224,6 +1646,308 @@ function useFindRecommendedChannelsSuspenseQuery(baseOptions) {
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindRecommendedChannelsDocument, options);
+}
+const FindSponsorsByChannelDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
+    query FindSponsorsByChannel($channelId: String!) {
+  findSponsorsByChannel(channelId: $channelId) {
+    user {
+      id
+      username
+      avatar
+    }
+  }
+}
+    `;
+function useFindSponsorsByChannelQuery(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useQuery"](FindSponsorsByChannelDocument, options);
+}
+function useFindSponsorsByChannelLazyQuery(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useLazyQuery"](FindSponsorsByChannelDocument, options);
+}
+function useFindSponsorsByChannelSuspenseQuery(baseOptions) {
+    const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindSponsorsByChannelDocument, options);
+}
+const FindChatMessagesByStreamDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
+    query FindChatMessagesByStream($streamId: String!) {
+  findChatMessagesByStream(streamId: $streamId) {
+    createdAt
+    text
+    user {
+      id
+      username
+    }
+  }
+}
+    `;
+function useFindChatMessagesByStreamQuery(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useQuery"](FindChatMessagesByStreamDocument, options);
+}
+function useFindChatMessagesByStreamLazyQuery(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useLazyQuery"](FindChatMessagesByStreamDocument, options);
+}
+function useFindChatMessagesByStreamSuspenseQuery(baseOptions) {
+    const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindChatMessagesByStreamDocument, options);
+}
+const FindMyFollowersDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
+    query FindMyFollowers {
+  findMyFollowers {
+    createdAt
+    follower {
+      avatar
+      username
+      isVerified
+    }
+  }
+}
+    `;
+function useFindMyFollowersQuery(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useQuery"](FindMyFollowersDocument, options);
+}
+function useFindMyFollowersLazyQuery(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useLazyQuery"](FindMyFollowersDocument, options);
+}
+function useFindMyFollowersSuspenseQuery(baseOptions) {
+    const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindMyFollowersDocument, options);
+}
+const FindMyFollowingsDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
+    query FindMyFollowings {
+  findMyFollowings {
+    createdAt
+    followingId
+  }
+}
+    `;
+function useFindMyFollowingsQuery(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useQuery"](FindMyFollowingsDocument, options);
+}
+function useFindMyFollowingsLazyQuery(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useLazyQuery"](FindMyFollowingsDocument, options);
+}
+function useFindMyFollowingsSuspenseQuery(baseOptions) {
+    const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindMyFollowingsDocument, options);
+}
+const FindMySponsorshipPlansDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
+    query FindMySponsorshipPlans {
+  findMySponsorshipPlans {
+    id
+    createdAt
+    title
+    price
+  }
+}
+    `;
+function useFindMySponsorshipPlansQuery(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useQuery"](FindMySponsorshipPlansDocument, options);
+}
+function useFindMySponsorshipPlansLazyQuery(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useLazyQuery"](FindMySponsorshipPlansDocument, options);
+}
+function useFindMySponsorshipPlansSuspenseQuery(baseOptions) {
+    const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindMySponsorshipPlansDocument, options);
+}
+const FindMySponsorsDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
+    query FindMySponsors {
+  findMySponsors {
+    expiresAt
+    user {
+      username
+      avatar
+      isVerified
+    }
+    plan {
+      title
+    }
+  }
+}
+    `;
+function useFindMySponsorsQuery(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useQuery"](FindMySponsorsDocument, options);
+}
+function useFindMySponsorsLazyQuery(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useLazyQuery"](FindMySponsorsDocument, options);
+}
+function useFindMySponsorsSuspenseQuery(baseOptions) {
+    const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindMySponsorsDocument, options);
+}
+const FindMyTransactionsDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
+    query FindMyTransactions {
+  findMyTransactions {
+    createdAt
+    status
+    amount
+  }
+}
+    `;
+function useFindMyTransactionsQuery(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useQuery"](FindMyTransactionsDocument, options);
+}
+function useFindMyTransactionsLazyQuery(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useLazyQuery"](FindMyTransactionsDocument, options);
+}
+function useFindMyTransactionsSuspenseQuery(baseOptions) {
+    const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindMyTransactionsDocument, options);
+}
+const FindAllStreamsDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
+    query FindAllStreams($filters: FiltersInput!) {
+  findAllStreams(filters: $filters) {
+    title
+    thumbnailUrl
+    isLive
+    user {
+      username
+      avatar
+      isVerified
+    }
+    category {
+      title
+      slug
+    }
+  }
+}
+    `;
+function useFindAllStreamsQuery(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useQuery"](FindAllStreamsDocument, options);
+}
+function useFindAllStreamsLazyQuery(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useLazyQuery"](FindAllStreamsDocument, options);
+}
+function useFindAllStreamsSuspenseQuery(baseOptions) {
+    const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindAllStreamsDocument, options);
+}
+const FindRandomStreamsDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
+    query FindRandomStreams {
+  findRandomStreams {
+    title
+    thumbnailUrl
+    isLive
+    user {
+      username
+      avatar
+      isVerified
+    }
+    category {
+      title
+      slug
+    }
+  }
+}
+    `;
+function useFindRandomStreamsQuery(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useQuery"](FindRandomStreamsDocument, options);
+}
+function useFindRandomStreamsLazyQuery(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useLazyQuery"](FindRandomStreamsDocument, options);
+}
+function useFindRandomStreamsSuspenseQuery(baseOptions) {
+    const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindRandomStreamsDocument, options);
 }
 const FindCurrentSessionDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
     query FindCurrentSession {
@@ -1326,11 +2050,13 @@ function useFindNotificationsUnreadCountSuspenseQuery(baseOptions) {
 const FindProfileDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
     query FindProfile {
   findProfile {
+    id
     username
     displayName
     email
     avatar
     bio
+    isVerified
     isTotpEnabled
     notificationSettings {
       siteNotifications
@@ -1339,6 +2065,9 @@ const FindProfileDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node
     stream {
       serverUrl
       streamKey
+      isChatEnabled
+      isChatFollowersOnly
+      isChatPremiumFollowersOnly
     }
   }
 }
@@ -1465,6 +2194,25 @@ function useGenerateTotpSecretSuspenseQuery(baseOptions) {
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useSuspenseQuery"](GenerateTotpSecretDocument, options);
+}
+const ChatMessageAddedDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
+    subscription ChatMessageAdded($streamId: String!) {
+  chatMessageAdded(streamId: $streamId) {
+    createdAt
+    text
+    user {
+      id
+      username
+    }
+  }
+}
+    `;
+function useChatMessageAddedSubscription(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSubscription$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useSubscription"](ChatMessageAddedDocument, options);
 }
 }),
 "[project]/src/hooks/useCurrent.ts [app-ssr] (ecmascript)", ((__turbopack_context__) => {
@@ -2350,8 +3098,15 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$libs$2f$constants$2f$
 ;
 function Search() {
     const t = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2d$intl$2f$dist$2f$esm$2f$development$2f$react$2d$client$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useTranslations"])('layout.search');
+    const searchParams = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$navigation$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useSearchParams"])();
     const [searchTerm, setSearchTerm] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])('');
     const router = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$navigation$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRouter"])();
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"])(()=>{
+        const currentTerm = searchParams.get('searchTerm')?.trim() ?? '';
+        setSearchTerm(currentTerm);
+    }, [
+        searchParams
+    ]);
     function onSubmit(e) {
         e.preventDefault();
         if (!searchTerm.trim()) {
@@ -2374,7 +3129,7 @@ function Search() {
                     className: "w-full rounded-full pr-10 pl-4 lg:w-100"
                 }, void 0, false, {
                     fileName: "[project]/src/components/layout/header/Search.tsx",
-                    lineNumber: 34,
+                    lineNumber: 38,
                     columnNumber: 5
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$common$2f$Button$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Button"], {
@@ -2384,23 +3139,23 @@ function Search() {
                         className: "absolute size-4.5"
                     }, void 0, false, {
                         fileName: "[project]/src/components/layout/header/Search.tsx",
-                        lineNumber: 42,
+                        lineNumber: 46,
                         columnNumber: 6
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/components/layout/header/Search.tsx",
-                    lineNumber: 41,
+                    lineNumber: 45,
                     columnNumber: 5
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/layout/header/Search.tsx",
-            lineNumber: 33,
+            lineNumber: 37,
             columnNumber: 4
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/components/layout/header/Search.tsx",
-        lineNumber: 32,
+        lineNumber: 36,
         columnNumber: 3
     }, this);
 }
@@ -2826,7 +3581,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$tw$2d$merge$
 function Skeleton({ className, ...props }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
         "data-slot": "skeleton",
-        className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$tw$2d$merge$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])('dark:bg-muted bg-card animate-pulse rounded-md', className),
+        className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$tw$2d$merge$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])('dark:bg-muted bg-card animate-pulse rounded-lg', className),
         ...props
     }, void 0, false, {
         fileName: "[project]/src/components/ui/common/Skeleton.tsx",
@@ -2952,7 +3707,7 @@ function ChannelItem({ channel }) {
             className: "w-ful mt-3 flex items-center justify-center",
             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$elements$2f$ChannelAvatar$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
                 channel: channel,
-                isLive: channel.stream.isLive
+                isLive: channel.stream?.isLive
             }, void 0, false, {
                 fileName: "[project]/src/components/layout/sidebar/ChannelItem.tsx",
                 lineNumber: 36,
@@ -2978,7 +3733,7 @@ function ChannelItem({ channel }) {
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$elements$2f$ChannelAvatar$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
                     size: 'sm',
                     channel: channel,
-                    isLive: channel.stream.isLive
+                    isLive: channel.stream?.isLive
                 }, void 0, false, {
                     fileName: "[project]/src/components/layout/sidebar/ChannelItem.tsx",
                     lineNumber: 52,
@@ -2999,7 +3754,7 @@ function ChannelItem({ channel }) {
                     lineNumber: 58,
                     columnNumber: 28
                 }, this),
-                channel.stream.isLive && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                channel.stream?.isLive && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                     className: "absolute right-5",
                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$elements$2f$LiveBadge$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                         fileName: "[project]/src/components/layout/sidebar/ChannelItem.tsx",

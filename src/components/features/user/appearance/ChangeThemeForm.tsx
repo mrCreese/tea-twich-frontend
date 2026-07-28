@@ -27,8 +27,6 @@ function ChangeThemeForm() {
 		form.setValue('theme', theme === 'dark' ? 'dark' : 'light');
 	}, [theme, form]);
 
-	console.log(form.getValues());
-
 	function onChange(value: boolean) {
 		const newThema = value ? 'dark' : 'light';
 

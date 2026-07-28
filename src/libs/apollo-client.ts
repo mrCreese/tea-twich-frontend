@@ -1,15 +1,76 @@
-import { ApolloClient, InMemoryCache, createHttpLink } from '@apollo/client';
+/* import { ApolloClient, InMemoryCache, split } from '@apollo/client';
+import { WebSocketLink } from '@apollo/client/link/ws';
+import { getMainDefinition } from '@apollo/client/utilities';
 import { createUploadLink } from 'apollo-upload-client';
 
-import { SERVER_URL } from './constants/url.constants';
+import { SERVER_URL, WEBSOCKET_URL } from './constants/url.constants';
 
 const httpLink = createUploadLink({
 	uri: SERVER_URL,
 	credentials: 'include',
 	headers: { 'apollo-require-preflight': 'true' }
 });
+const wsLink = new WebSocketLink({
+	uri: WEBSOCKET_URL,
+	options: { reconnect: true }
+});
+
+const splitLink = split(
+	({ query }) => {
+		const definition = getMainDefinition(query);
+		return (
+			definition.kind === 'OperationDefinition' &&
+			definition.operation === 'subscription'
+		);
+	},
+	wsLink,
+	httpLink
+);
 
 export const client = new ApolloClient({
-	link: httpLink,
+	link: splitLink,
+	cache: new InMemoryCache()
+}); */
+import { ApolloClient, InMemoryCache, split } from '@apollo/client';
+import { GraphQLWsLink } from '@apollo/client/link/subscriptions';
+import { getMainDefinition } from '@apollo/client/utilities';
+import { createUploadLink } from 'apollo-upload-client';
+import { createClient } from 'graphql-ws';
+
+import { SERVER_URL, WEBSOCKET_URL } from './constants/url.constants';
+
+const httpLink = createUploadLink({
+	uri: SERVER_URL,
+	credentials: 'include',
+	headers: {
+		'apollo-require-preflight': 'true'
+	}
+});
+
+const wsLink = new GraphQLWsLink(
+	createClient({
+		url: WEBSOCKET_URL,
+		retryAttempts: Infinity
+		/* connectionParams: {
+			Authorization: `Bearer ${token}` // se usi autenticazione
+		} */
+	})
+);
+
+const splitLink = split(
+	({ query }) => {
+		const definition = getMainDefinition(query);
+
+		return (
+			definition.kind === 'OperationDefinition' &&
+			definition.operation === 'subscription'
+		);
+	},
+	wsLink,
+	httpLink
+);
+
+export const client = new ApolloClient({
+	link: splitLink,
 	cache: new InMemoryCache()
 });

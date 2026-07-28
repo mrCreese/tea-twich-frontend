@@ -38,19 +38,7 @@ function ChangeNotificationsSettingsForm() {
 	});
 
 	const [update, { loading: isLoadingUpdate }] =
-		useChangeNotificationsSettingsMutation(/* {
-			onCompleted(data) {
-				refetch();
-				toast.success(t('successMessage'));
-
-				if (data.changeNotificationSettings.telegramAuthToken) {
-					window.open(
-						`${TELEGRAM_BOT}${data.changeNotificationSettings.telegramAuthToken}`,
-						'_blank'
-					);
-				}
-			}
-		} */);
+		useChangeNotificationsSettingsMutation();
 
 	function onChange(
 		field: keyof TypeChangeNotificationsSettingsSchema,

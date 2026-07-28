@@ -31,7 +31,7 @@
 				"followers": "Iscritti",
 				"sponsors": "Sponsors",
 				"premium": "Piani premium",
-				"transactions": "Tranzizzioni"
+				"transactions": "Transizzioni"
 			},
 
 			"userNav": {
@@ -43,6 +43,86 @@
 			"recommended": { "heading": "Raccomandati" }
 		},
 		"search": { "placeholder": "Ricerca" }
+	},
+	"home": {
+		"streamsHeading": "Canali che possono piacerti",
+		"categoriesHeading": "Categorie che possono piacerti"
+	},
+	"categories": {
+		"heading": "Categorie",
+		"overview": { "heading": "Stream dell categoria" }
+	},
+	"streams": { "heading": "Streams", "searchHeading": "Ricerca" },
+	"stream": {
+		"video": {
+			"offline": "offline",
+			"loading": "Loading...",
+			"player": {
+				"volume": "Volume",
+				"fullscreen": {
+					"open": "Schermo intero",
+					"exit": "Chiudere schermo intero"
+				}
+			}
+		},
+		"info": { "viewers": "Spettatori", "offline": "Offline" },
+		"actions": {
+			"follow": {
+				"confirmUnfollowHeading": "Non seguire",
+				"confirmUnfollowMessage": "Non riceverai piu avvisi da questo canale e scomparira dal elenco dei preferiti",
+				"unfollowButton": "Non seguire",
+				"followButton": "Seguire",
+				"successFollowMessage": "Adesso segui questo canale",
+				"errorFollowMessage": "Errore",
+				"successUnfollowMessage": "Non segui piu questo canale",
+				"errorUnfollowMessage": "Errore"
+			},
+			"support": {
+				"alreadySponsor": "Sei sponsor",
+				"supportAuthor": "supportare Autore",
+				"perMonth": "Al mese",
+				"choose": "Scegli",
+				"errorMessage": "Errore durante creazione del pagamento"
+			},
+			"share": { "heading": "Condividere con" }
+		},
+		"aboutChannel": {
+			"heading": "Info del",
+			"followersCount": "Followers",
+			"noDescription": "Descrizione assente"
+		},
+		"sponsors": { "heading": "Sostenitori del canale" },
+		"chat": {
+			"heading": "chat",
+			"unavailable": "Chat bloccato",
+			"unavailableMessage": "Chat bloccato, per momento sul canale non e presente aluna diretta. Passa piu tardi",
+			"loading": "Collegamento...",
+			"info": {
+				"authRequired": "autorizazzione richiesta",
+				"chatDisabled": "Chat dissativato",
+				"premiumFollowersOnly": "Solo per sostenitori",
+				"followersOnly": "Solo per followers"
+			},
+			"sendMessage": {
+				"placeholder": "Mandare messagio",
+				"emojiPlaceholder": "Cerca",
+				"errorMessage": "Errore durante invio messagio"
+			}
+		}
+	},
+	"success": {
+		"heading": "Pagamento effetuato con successo",
+		"details": {
+			"heading": "Dettagli della sponsorizazzione:",
+			"price": "Prezzo:",
+			"duration": "Periodo:",
+			"channel": "Canale:",
+			"month": "Mese"
+		},
+		"congratulations": "Adesso avete accesso al premium content del canale!",
+		"backToHome": "Tornare su pagina principale",
+		"backToChannel": "Tornare sul canale",
+		"support": "Sei hai domande, chiedi al nostro servizio"
 	},
 	"auth": {
 		"register": {
@@ -313,7 +393,7 @@
 				"description": "Generare URL e chiave per trasmettere le dirette"
 			},
 			"url": { "heading": "URL" },
-			"key": { "heading": "Chiave per la diretta" },
+			"key": { "heading": "CHIAVE" },
 			"instructionModal": {
 				"trigger": "Istruzione",
 				"heading": "🛠️ Istruzione per impostare OBD per le prime dirette 🛠️",
@@ -348,16 +428,118 @@
 				"trigger": "Creare chiave",
 				"heading": "Creare chiavi",
 				"ingressTypeLabel": "Tipo connessione",
+				"ingressTypePlaceholder": "Scegli tipo di connessione",
 				"ingressTypeDescription": "Scegli RTMP per la diretta classica o WHIP per WebRTC dirette",
 				"submitButton": "Creare",
 				"successMessage": "Connessione creata",
 				"errorMessage": "Errore durante creazione della connessione"
 			}
+		},
+		"chat": {
+			"header": {
+				"heading": "Impostazioni chat",
+				"description": "Qui puo impostare vaie opzioni della chat"
+			},
+			"isChatEnabled": {
+				"heading": "Attivare chat",
+				"description": "Se attivi chat, spettatori potranno scrivere messaggi nella chat della tua diretta"
+			},
+			"isChatFollowersOnly": {
+				"heading": "Chat solo ai iscritti",
+				"description": "Se attivi questa impostazione, solo tuoi followers potrano scrivere messaggi nella chat della tua diretta"
+			},
+			"isChatPremiumFollowersOnly": {
+				"heading": "Chat solo ai iscritti premium",
+				"description": "Se attivi questa impostazione, solo tuoi followers premium potrano scrivere messaggi nella chat della tua diretta"
+			},
+			"successMessage": "Impostazioni della chat aggiornate",
+			"errorMessage": "Errore durante aggiornamento impostazioni della chat"
+		},
+		"followers": {
+			"header": {
+				"heading": "Followers",
+				"description": "Qui puoi vedere elenco dei tuoi followers"
+			},
+			"columns": {
+				"date": "Data",
+				"user": "Utente",
+				"actions": "Azioni",
+				"viewChannel": "Vedere canale"
+			}
+		},
+		"sponsors": {
+			"header": {
+				"heading": "Sostenitori",
+				"description": "Qui puoi vedere elenco dei tuoi sostenitori"
+			},
+			"columns": {
+				"date": "Data Fine",
+				"user": "Utente",
+				"plan": "Piano",
+				"actions": "Azioni",
+				"viewChannel": "Vedere canale"
+			}
+		},
+		"plans": {
+			"header": {
+				"heading": "Premium piani",
+				"description": "Qui presente elenco premium piani del tuo canale"
+			},
+			"alert": {
+				"heading": "Richiesta verifica del canale",
+				"description": "Per creare premium piano tuo canale deve essere verificato. Per verificare canale hai bisogno di 10 followers"
+			},
+			"createForm": {
+				"trigger": "Creare piano",
+				"heading": "Creare piano",
+				"titleLabel": "Nome",
+				"titlePlaceholder": "Premium piano del canale",
+				"titleDescription": "Inserire nome del piano. Questo nome sara visibile ai tuoi followers",
+				"descriptionLabel": "Descrizione",
+				"descriptionPlaceholder": "Descrivi cosa include piano",
+				"descriptionDescription": "Descrivi cosa include piano. Questo aiutera a followers capire vantagi del'iscrizione",
+				"priceLabel": "Prezzo",
+				"priceDescription": "Inserire prezzo del piano. Questa e la somma che followers pagheranno per iscrizione",
+				"submitButton": "Creare",
+				"successMessage": "Piano premium creato",
+				"errorMessage": "Errore durante creazione del piano"
+			},
+			"columns": {
+				"date": "Data creazione",
+				"title": "Titolo",
+				"price": "Prezzo",
+				"actions": "Azioni",
+				"remove": "Eliminare",
+				"successMessage": "Piano eliminato",
+				"errorMessage": "Errore durante eliminazione piano"
+			}
+		},
+		"transactions": {
+			"header": {
+				"heading": "Transazioni",
+				"description": "Qui presenti transazioni legati al tuo canale"
+			},
+
+			"columns": {
+				"date": "Data creazione",
+				"status": "Stato",
+				"success": "Successo",
+				"pending": "In Attesa",
+				"failed": "Fallito",
+				"expired": "Concluso",
+				"amount": "Somma"
+			}
 		}
 	},
 	"components": {
 		"liveBadge": { "text": "In diretta" },
-		"confirmModal": { "cancel": "Annulla", "continue": "Continuare" }
+		"confirmModal": { "cancel": "Annulla", "continue": "Continuare" },
+		"copyButton": { "successMessage": "Coppiato" },
+		"dataTable": { "notFound": "Nessun dato trovato" },
+		"emptyState": {
+			"heading": "Non trovato",
+			"text": "Abbiamo cercato dapertutto, per con dispaicere non abbiamo trovat nulla sulla tua richiesta. Prova a cercare qualcosa d'altro?"
+		}
 	},
 	"utils": {
 		"formatDate": {

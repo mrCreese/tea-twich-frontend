@@ -81,9 +81,12 @@ __turbopack_context__.s([
     "MEDIA_URL",
     ()=>MEDIA_URL,
     "SERVER_URL",
-    ()=>SERVER_URL
+    ()=>SERVER_URL,
+    "WEBSOCKET_URL",
+    ()=>WEBSOCKET_URL
 ]);
 const SERVER_URL = ("TURBOPACK compile-time value", "http://localhost:4000/graphql");
+const WEBSOCKET_URL = ("TURBOPACK compile-time value", "ws://localhost:4000/graphql");
 const MEDIA_URL = ("TURBOPACK compile-time value", "http://localhost:9000/twitch-copy-files");
 }),
 "[project]/src/libs/apollo-client.ts [app-ssr] (ecmascript)", ((__turbopack_context__) => {
@@ -93,10 +96,49 @@ __turbopack_context__.s([
     "client",
     ()=>client
 ]);
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$core$2f$ApolloClient$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__ = __turbopack_context__.i("[project]/node_modules/@apollo/client/core/ApolloClient.js [app-ssr] (ecmascript) <locals>");
+/* import { ApolloClient, InMemoryCache, split } from '@apollo/client';
+import { WebSocketLink } from '@apollo/client/link/ws';
+import { getMainDefinition } from '@apollo/client/utilities';
+import { createUploadLink } from 'apollo-upload-client';
+
+import { SERVER_URL, WEBSOCKET_URL } from './constants/url.constants';
+
+const httpLink = createUploadLink({
+	uri: SERVER_URL,
+	credentials: 'include',
+	headers: { 'apollo-require-preflight': 'true' }
+});
+const wsLink = new WebSocketLink({
+	uri: WEBSOCKET_URL,
+	options: { reconnect: true }
+});
+
+const splitLink = split(
+	({ query }) => {
+		const definition = getMainDefinition(query);
+		return (
+			definition.kind === 'OperationDefinition' &&
+			definition.operation === 'subscription'
+		);
+	},
+	wsLink,
+	httpLink
+);
+
+export const client = new ApolloClient({
+	link: splitLink,
+	cache: new InMemoryCache()
+}); */ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$core$2f$ApolloClient$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__ = __turbopack_context__.i("[project]/node_modules/@apollo/client/core/ApolloClient.js [app-ssr] (ecmascript) <locals>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$cache$2f$inmemory$2f$inMemoryCache$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/@apollo/client/cache/inmemory/inMemoryCache.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$link$2f$core$2f$split$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/@apollo/client/link/core/split.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$link$2f$subscriptions$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/@apollo/client/link/subscriptions/index.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$utilities$2f$graphql$2f$getFromAST$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/@apollo/client/utilities/graphql/getFromAST.js [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$apollo$2d$upload$2d$client$2f$public$2f$createUploadLink$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__createUploadLink$3e$__ = __turbopack_context__.i("[project]/node_modules/apollo-upload-client/public/createUploadLink.js [app-ssr] (ecmascript) <export default as createUploadLink>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$ws$2f$dist$2f$client$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__ = __turbopack_context__.i("[project]/node_modules/graphql-ws/dist/client.js [app-ssr] (ecmascript) <locals>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$libs$2f$constants$2f$url$2e$constants$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/libs/constants/url.constants.ts [app-ssr] (ecmascript)");
+;
+;
+;
 ;
 ;
 ;
@@ -107,8 +149,16 @@ const httpLink = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_module
         'apollo-require-preflight': 'true'
     }
 });
+const wsLink = new __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$link$2f$subscriptions$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["GraphQLWsLink"]((0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$ws$2f$dist$2f$client$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["createClient"])({
+    url: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$libs$2f$constants$2f$url$2e$constants$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["WEBSOCKET_URL"],
+    retryAttempts: Infinity
+}));
+const splitLink = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$link$2f$core$2f$split$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["split"])(({ query })=>{
+    const definition = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$utilities$2f$graphql$2f$getFromAST$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getMainDefinition"])(query);
+    return definition.kind === 'OperationDefinition' && definition.operation === 'subscription';
+}, wsLink, httpLink);
 const client = new __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$core$2f$ApolloClient$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["ApolloClient"]({
-    link: httpLink,
+    link: splitLink,
     cache: new __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$cache$2f$inmemory$2f$inMemoryCache$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["InMemoryCache"]()
 });
 }),

@@ -254,7 +254,8 @@ const buttonVariants = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_
         },
         size: {
             default: 'h-10 px-5 py-2 rounded-full',
-            icon: 'size-10 rounded-full'
+            icon: 'size-10 rounded-full',
+            lgIcon: 'size-14 rounded-full'
         }
     },
     defaultVariants: {
@@ -264,11 +265,11 @@ const buttonVariants = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_
 });
 function Button(t0) {
     const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(17);
-    if ($[0] !== "1b7473d0cf3ba266ca6f640835c00b6784e2a85ab028332defec845fed785a99") {
+    if ($[0] !== "66faba5192a1e5b9d3d9fd329d8408455077e6a7ed97ceee461c099ac73f551a") {
         for(let $i = 0; $i < 17; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "1b7473d0cf3ba266ca6f640835c00b6784e2a85ab028332defec845fed785a99";
+        $[0] = "66faba5192a1e5b9d3d9fd329d8408455077e6a7ed97ceee461c099ac73f551a";
     }
     let className;
     let props;
@@ -316,7 +317,7 @@ function Button(t0) {
             ...props
         }, void 0, false, {
             fileName: "[project]/src/components/ui/common/Button.tsx",
-            lineNumber: 76,
+            lineNumber: 77,
             columnNumber: 10
         }, this);
         $[11] = Comp;
@@ -439,7 +440,7 @@ const KEYS_LINK = DASHBOARD_LINK + '/keys';
 const CHAT_LINK = DASHBOARD_LINK + '/chat';
 const FOLLOWERS_LINK = DASHBOARD_LINK + '/followers';
 const SPONSORS_LINK = DASHBOARD_LINK + '/sponsors';
-const PREMIUM_LINK = DASHBOARD_LINK + '/premium';
+const PREMIUM_LINK = DASHBOARD_LINK + '/plans';
 const TRANSACTIONS_LINK = DASHBOARD_LINK + '/transactions';
 const TELEGRAM_BOT = 'https://t.me/teastreamcreese_bot?start=';
 if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
@@ -1657,12 +1658,12 @@ const avatarSizes = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_mod
     }
 });
 function ChannelAvatar(t0) {
-    const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(17);
-    if ($[0] !== "4d515e5672d9e95982c52e871dfc523e8a523ecbfa77fea7539ee2e98a9b47aa") {
-        for(let $i = 0; $i < 17; $i += 1){
+    const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(18);
+    if ($[0] !== "c0b393420d929ed21483ed29c8bd076b19605c6321b7f50a7256711ceee9dbb7") {
+        for(let $i = 0; $i < 18; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "4d515e5672d9e95982c52e871dfc523e8a523ecbfa77fea7539ee2e98a9b47aa";
+        $[0] = "c0b393420d929ed21483ed29c8bd076b19605c6321b7f50a7256711ceee9dbb7";
     }
     const { size, channel, isLive } = t0;
     let t1;
@@ -1700,59 +1701,61 @@ function ChannelAvatar(t0) {
         t3 = $[7];
     }
     const t4 = size === "xl" && "text-4xl";
-    let t5;
-    if ($[8] !== t4) {
-        t5 = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$tw$2d$merge$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["cn"])(t4);
+    const t5 = size === "lg" && "text-2xl";
+    let t6;
+    if ($[8] !== t4 || $[9] !== t5) {
+        t6 = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$tw$2d$merge$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["cn"])(t4, t5);
         $[8] = t4;
         $[9] = t5;
+        $[10] = t6;
     } else {
-        t5 = $[9];
+        t6 = $[10];
     }
-    const t6 = channel.username?.[0];
-    let t7;
-    if ($[10] !== t5 || $[11] !== t6) {
-        t7 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$common$2f$Avatar$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["AvatarFallback"], {
-            className: t5,
-            children: t6
+    const t7 = channel.username?.[0];
+    let t8;
+    if ($[11] !== t6 || $[12] !== t7) {
+        t8 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$common$2f$Avatar$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["AvatarFallback"], {
+            className: t6,
+            children: t7
         }, void 0, false, {
             fileName: "[project]/src/components/ui/elements/ChannelAvatar.tsx",
-            lineNumber: 76,
+            lineNumber: 78,
             columnNumber: 10
         }, this);
-        $[10] = t5;
         $[11] = t6;
         $[12] = t7;
+        $[13] = t8;
     } else {
-        t7 = $[12];
+        t8 = $[13];
     }
-    let t8;
-    if ($[13] !== t1 || $[14] !== t3 || $[15] !== t7) {
-        t8 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+    let t9;
+    if ($[14] !== t1 || $[15] !== t3 || $[16] !== t8) {
+        t9 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
             className: "relative",
             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$common$2f$Avatar$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Avatar"], {
                 className: t1,
                 children: [
                     t3,
-                    t7
+                    t8
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/ui/elements/ChannelAvatar.tsx",
-                lineNumber: 85,
+                lineNumber: 87,
                 columnNumber: 36
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/components/ui/elements/ChannelAvatar.tsx",
-            lineNumber: 85,
+            lineNumber: 87,
             columnNumber: 10
         }, this);
-        $[13] = t1;
-        $[14] = t3;
-        $[15] = t7;
+        $[14] = t1;
+        $[15] = t3;
         $[16] = t8;
+        $[17] = t9;
     } else {
-        t8 = $[16];
+        t9 = $[17];
     }
-    return t8;
+    return t9;
 }
 _c = ChannelAvatar;
 var _c;
@@ -1765,6 +1768,8 @@ if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelper
 "use strict";
 
 __turbopack_context__.s([
+    "ChangeChatSettingsDocument",
+    ()=>ChangeChatSettingsDocument,
     "ChangeEmailDocument",
     ()=>ChangeEmailDocument,
     "ChangeNotificationsSettingsDocument",
@@ -1775,10 +1780,16 @@ __turbopack_context__.s([
     ()=>ChangeProfileAvatarDocument,
     "ChangeProfileInfoDocument",
     ()=>ChangeProfileInfoDocument,
+    "ChatMessageAddedDocument",
+    ()=>ChatMessageAddedDocument,
     "ClearSessionCookieDocument",
     ()=>ClearSessionCookieDocument,
+    "CreateIngressDocument",
+    ()=>CreateIngressDocument,
     "CreateSocialLinkDocument",
     ()=>CreateSocialLinkDocument,
+    "CreateSponsorShipPlanDocument",
+    ()=>CreateSponsorShipPlanDocument,
     "CreateUserDocument",
     ()=>CreateUserDocument,
     "DeactivateAccountDocument",
@@ -1787,26 +1798,58 @@ __turbopack_context__.s([
     ()=>DisableTotpDocument,
     "EnableTotpDocument",
     ()=>EnableTotpDocument,
+    "FindAllCategoriesDocument",
+    ()=>FindAllCategoriesDocument,
+    "FindAllStreamsDocument",
+    ()=>FindAllStreamsDocument,
+    "FindCategoryBySlugDocument",
+    ()=>FindCategoryBySlugDocument,
+    "FindChannelByUsernameDocument",
+    ()=>FindChannelByUsernameDocument,
+    "FindChatMessagesByStreamDocument",
+    ()=>FindChatMessagesByStreamDocument,
     "FindCurrentSessionDocument",
     ()=>FindCurrentSessionDocument,
+    "FindMyFollowersDocument",
+    ()=>FindMyFollowersDocument,
+    "FindMyFollowingsDocument",
+    ()=>FindMyFollowingsDocument,
+    "FindMySponsorsDocument",
+    ()=>FindMySponsorsDocument,
+    "FindMySponsorshipPlansDocument",
+    ()=>FindMySponsorshipPlansDocument,
+    "FindMyTransactionsDocument",
+    ()=>FindMyTransactionsDocument,
     "FindNotificationsByUserDocument",
     ()=>FindNotificationsByUserDocument,
     "FindNotificationsUnreadCountDocument",
     ()=>FindNotificationsUnreadCountDocument,
     "FindProfileDocument",
     ()=>FindProfileDocument,
+    "FindRandomCategoriesDocument",
+    ()=>FindRandomCategoriesDocument,
+    "FindRandomStreamsDocument",
+    ()=>FindRandomStreamsDocument,
     "FindRecommendedChannelsDocument",
     ()=>FindRecommendedChannelsDocument,
     "FindSessionsByUserDocument",
     ()=>FindSessionsByUserDocument,
     "FindSocialLinksDocument",
     ()=>FindSocialLinksDocument,
+    "FindSponsorsByChannelDocument",
+    ()=>FindSponsorsByChannelDocument,
+    "FollowChannelDocument",
+    ()=>FollowChannelDocument,
+    "GenerateStreamTokenDocument",
+    ()=>GenerateStreamTokenDocument,
     "GenerateTotpSecretDocument",
     ()=>GenerateTotpSecretDocument,
     "LoginUserDocument",
     ()=>LoginUserDocument,
     "LogoutUserDocument",
     ()=>LogoutUserDocument,
+    "MakePaymentDocument",
+    ()=>MakePaymentDocument,
     "NewPasswordDocument",
     ()=>NewPasswordDocument,
     "NotificationType",
@@ -1817,16 +1860,24 @@ __turbopack_context__.s([
     ()=>RemoveSessionDocument,
     "RemoveSocialLinkDocument",
     ()=>RemoveSocialLinkDocument,
+    "RemoveSponsorShipPlanDocument",
+    ()=>RemoveSponsorShipPlanDocument,
     "ReorderSocialLinksDocument",
     ()=>ReorderSocialLinksDocument,
     "ResetPasswordDocument",
     ()=>ResetPasswordDocument,
+    "SendChatMessageDocument",
+    ()=>SendChatMessageDocument,
     "TransactionStatus",
     ()=>TransactionStatus,
+    "UnfollowChannelDocument",
+    ()=>UnfollowChannelDocument,
     "UpdateSocialLinkDocument",
     ()=>UpdateSocialLinkDocument,
     "VerifyAccountDocument",
     ()=>VerifyAccountDocument,
+    "useChangeChatSettingsMutation",
+    ()=>useChangeChatSettingsMutation,
     "useChangeEmailMutation",
     ()=>useChangeEmailMutation,
     "useChangeNotificationsSettingsMutation",
@@ -1837,10 +1888,16 @@ __turbopack_context__.s([
     ()=>useChangeProfileAvatarMutation,
     "useChangeProfileInfoMutation",
     ()=>useChangeProfileInfoMutation,
+    "useChatMessageAddedSubscription",
+    ()=>useChatMessageAddedSubscription,
     "useClearSessionCookieMutation",
     ()=>useClearSessionCookieMutation,
+    "useCreateIngressMutation",
+    ()=>useCreateIngressMutation,
     "useCreateSocialLinkMutation",
     ()=>useCreateSocialLinkMutation,
+    "useCreateSponsorShipPlanMutation",
+    ()=>useCreateSponsorShipPlanMutation,
     "useCreateUserMutation",
     ()=>useCreateUserMutation,
     "useDeactivateAccountMutation",
@@ -1849,12 +1906,72 @@ __turbopack_context__.s([
     ()=>useDisableTotpMutation,
     "useEnableTotpMutation",
     ()=>useEnableTotpMutation,
+    "useFindAllCategoriesLazyQuery",
+    ()=>useFindAllCategoriesLazyQuery,
+    "useFindAllCategoriesQuery",
+    ()=>useFindAllCategoriesQuery,
+    "useFindAllCategoriesSuspenseQuery",
+    ()=>useFindAllCategoriesSuspenseQuery,
+    "useFindAllStreamsLazyQuery",
+    ()=>useFindAllStreamsLazyQuery,
+    "useFindAllStreamsQuery",
+    ()=>useFindAllStreamsQuery,
+    "useFindAllStreamsSuspenseQuery",
+    ()=>useFindAllStreamsSuspenseQuery,
+    "useFindCategoryBySlugLazyQuery",
+    ()=>useFindCategoryBySlugLazyQuery,
+    "useFindCategoryBySlugQuery",
+    ()=>useFindCategoryBySlugQuery,
+    "useFindCategoryBySlugSuspenseQuery",
+    ()=>useFindCategoryBySlugSuspenseQuery,
+    "useFindChannelByUsernameLazyQuery",
+    ()=>useFindChannelByUsernameLazyQuery,
+    "useFindChannelByUsernameQuery",
+    ()=>useFindChannelByUsernameQuery,
+    "useFindChannelByUsernameSuspenseQuery",
+    ()=>useFindChannelByUsernameSuspenseQuery,
+    "useFindChatMessagesByStreamLazyQuery",
+    ()=>useFindChatMessagesByStreamLazyQuery,
+    "useFindChatMessagesByStreamQuery",
+    ()=>useFindChatMessagesByStreamQuery,
+    "useFindChatMessagesByStreamSuspenseQuery",
+    ()=>useFindChatMessagesByStreamSuspenseQuery,
     "useFindCurrentSessionLazyQuery",
     ()=>useFindCurrentSessionLazyQuery,
     "useFindCurrentSessionQuery",
     ()=>useFindCurrentSessionQuery,
     "useFindCurrentSessionSuspenseQuery",
     ()=>useFindCurrentSessionSuspenseQuery,
+    "useFindMyFollowersLazyQuery",
+    ()=>useFindMyFollowersLazyQuery,
+    "useFindMyFollowersQuery",
+    ()=>useFindMyFollowersQuery,
+    "useFindMyFollowersSuspenseQuery",
+    ()=>useFindMyFollowersSuspenseQuery,
+    "useFindMyFollowingsLazyQuery",
+    ()=>useFindMyFollowingsLazyQuery,
+    "useFindMyFollowingsQuery",
+    ()=>useFindMyFollowingsQuery,
+    "useFindMyFollowingsSuspenseQuery",
+    ()=>useFindMyFollowingsSuspenseQuery,
+    "useFindMySponsorsLazyQuery",
+    ()=>useFindMySponsorsLazyQuery,
+    "useFindMySponsorsQuery",
+    ()=>useFindMySponsorsQuery,
+    "useFindMySponsorsSuspenseQuery",
+    ()=>useFindMySponsorsSuspenseQuery,
+    "useFindMySponsorshipPlansLazyQuery",
+    ()=>useFindMySponsorshipPlansLazyQuery,
+    "useFindMySponsorshipPlansQuery",
+    ()=>useFindMySponsorshipPlansQuery,
+    "useFindMySponsorshipPlansSuspenseQuery",
+    ()=>useFindMySponsorshipPlansSuspenseQuery,
+    "useFindMyTransactionsLazyQuery",
+    ()=>useFindMyTransactionsLazyQuery,
+    "useFindMyTransactionsQuery",
+    ()=>useFindMyTransactionsQuery,
+    "useFindMyTransactionsSuspenseQuery",
+    ()=>useFindMyTransactionsSuspenseQuery,
     "useFindNotificationsByUserLazyQuery",
     ()=>useFindNotificationsByUserLazyQuery,
     "useFindNotificationsByUserQuery",
@@ -1873,6 +1990,18 @@ __turbopack_context__.s([
     ()=>useFindProfileQuery,
     "useFindProfileSuspenseQuery",
     ()=>useFindProfileSuspenseQuery,
+    "useFindRandomCategoriesLazyQuery",
+    ()=>useFindRandomCategoriesLazyQuery,
+    "useFindRandomCategoriesQuery",
+    ()=>useFindRandomCategoriesQuery,
+    "useFindRandomCategoriesSuspenseQuery",
+    ()=>useFindRandomCategoriesSuspenseQuery,
+    "useFindRandomStreamsLazyQuery",
+    ()=>useFindRandomStreamsLazyQuery,
+    "useFindRandomStreamsQuery",
+    ()=>useFindRandomStreamsQuery,
+    "useFindRandomStreamsSuspenseQuery",
+    ()=>useFindRandomStreamsSuspenseQuery,
     "useFindRecommendedChannelsLazyQuery",
     ()=>useFindRecommendedChannelsLazyQuery,
     "useFindRecommendedChannelsQuery",
@@ -1891,6 +2020,16 @@ __turbopack_context__.s([
     ()=>useFindSocialLinksQuery,
     "useFindSocialLinksSuspenseQuery",
     ()=>useFindSocialLinksSuspenseQuery,
+    "useFindSponsorsByChannelLazyQuery",
+    ()=>useFindSponsorsByChannelLazyQuery,
+    "useFindSponsorsByChannelQuery",
+    ()=>useFindSponsorsByChannelQuery,
+    "useFindSponsorsByChannelSuspenseQuery",
+    ()=>useFindSponsorsByChannelSuspenseQuery,
+    "useFollowChannelMutation",
+    ()=>useFollowChannelMutation,
+    "useGenerateStreamTokenMutation",
+    ()=>useGenerateStreamTokenMutation,
     "useGenerateTotpSecretLazyQuery",
     ()=>useGenerateTotpSecretLazyQuery,
     "useGenerateTotpSecretQuery",
@@ -1901,6 +2040,8 @@ __turbopack_context__.s([
     ()=>useLoginUserMutation,
     "useLogoutUserMutation",
     ()=>useLogoutUserMutation,
+    "useMakePaymentMutation",
+    ()=>useMakePaymentMutation,
     "useNewPasswordMutation",
     ()=>useNewPasswordMutation,
     "useRemoveProfileAvatarMutation",
@@ -1909,22 +2050,29 @@ __turbopack_context__.s([
     ()=>useRemoveSessionMutation,
     "useRemoveSocialLinkMutation",
     ()=>useRemoveSocialLinkMutation,
+    "useRemoveSponsorShipPlanMutation",
+    ()=>useRemoveSponsorShipPlanMutation,
     "useReorderSocialLinksMutation",
     ()=>useReorderSocialLinksMutation,
     "useResetPasswordMutation",
     ()=>useResetPasswordMutation,
+    "useSendChatMessageMutation",
+    ()=>useSendChatMessageMutation,
+    "useUnfollowChannelMutation",
+    ()=>useUnfollowChannelMutation,
     "useUpdateSocialLinkMutation",
     ()=>useUpdateSocialLinkMutation,
     "useVerifyAccountMutation",
     ()=>useVerifyAccountMutation
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/graphql-tag/lib/index.js [app-client] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/@apollo/client/react/hooks/useSuspenseQuery.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSubscription$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/@apollo/client/react/hooks/useSubscription.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/@apollo/client/react/hooks/useMutation.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/@apollo/client/react/hooks/useQuery.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/@apollo/client/react/hooks/useLazyQuery.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/@apollo/client/react/hooks/constants.js [app-client] (ecmascript)");
-var _s = __turbopack_context__.k.signature(), _s1 = __turbopack_context__.k.signature(), _s2 = __turbopack_context__.k.signature(), _s3 = __turbopack_context__.k.signature(), _s4 = __turbopack_context__.k.signature(), _s5 = __turbopack_context__.k.signature(), _s6 = __turbopack_context__.k.signature(), _s7 = __turbopack_context__.k.signature(), _s8 = __turbopack_context__.k.signature(), _s9 = __turbopack_context__.k.signature(), _s10 = __turbopack_context__.k.signature(), _s11 = __turbopack_context__.k.signature(), _s12 = __turbopack_context__.k.signature(), _s13 = __turbopack_context__.k.signature(), _s14 = __turbopack_context__.k.signature(), _s15 = __turbopack_context__.k.signature(), _s16 = __turbopack_context__.k.signature(), _s17 = __turbopack_context__.k.signature(), _s18 = __turbopack_context__.k.signature(), _s19 = __turbopack_context__.k.signature(), _s20 = __turbopack_context__.k.signature(), _s21 = __turbopack_context__.k.signature(), _s22 = __turbopack_context__.k.signature(), _s23 = __turbopack_context__.k.signature(), _s24 = __turbopack_context__.k.signature(), _s25 = __turbopack_context__.k.signature(), _s26 = __turbopack_context__.k.signature(), _s27 = __turbopack_context__.k.signature(), _s28 = __turbopack_context__.k.signature(), _s29 = __turbopack_context__.k.signature(), _s30 = __turbopack_context__.k.signature(), _s31 = __turbopack_context__.k.signature(), _s32 = __turbopack_context__.k.signature(), _s33 = __turbopack_context__.k.signature(), _s34 = __turbopack_context__.k.signature(), _s35 = __turbopack_context__.k.signature(), _s36 = __turbopack_context__.k.signature(), _s37 = __turbopack_context__.k.signature(), _s38 = __turbopack_context__.k.signature(), _s39 = __turbopack_context__.k.signature(), _s40 = __turbopack_context__.k.signature(), _s41 = __turbopack_context__.k.signature(), _s42 = __turbopack_context__.k.signature(), _s43 = __turbopack_context__.k.signature(), _s44 = __turbopack_context__.k.signature();
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/@apollo/client/react/hooks/useSuspenseQuery.js [app-client] (ecmascript)");
+var _s = __turbopack_context__.k.signature(), _s1 = __turbopack_context__.k.signature(), _s2 = __turbopack_context__.k.signature(), _s3 = __turbopack_context__.k.signature(), _s4 = __turbopack_context__.k.signature(), _s5 = __turbopack_context__.k.signature(), _s6 = __turbopack_context__.k.signature(), _s7 = __turbopack_context__.k.signature(), _s8 = __turbopack_context__.k.signature(), _s9 = __turbopack_context__.k.signature(), _s10 = __turbopack_context__.k.signature(), _s11 = __turbopack_context__.k.signature(), _s12 = __turbopack_context__.k.signature(), _s13 = __turbopack_context__.k.signature(), _s14 = __turbopack_context__.k.signature(), _s15 = __turbopack_context__.k.signature(), _s16 = __turbopack_context__.k.signature(), _s17 = __turbopack_context__.k.signature(), _s18 = __turbopack_context__.k.signature(), _s19 = __turbopack_context__.k.signature(), _s20 = __turbopack_context__.k.signature(), _s21 = __turbopack_context__.k.signature(), _s22 = __turbopack_context__.k.signature(), _s23 = __turbopack_context__.k.signature(), _s24 = __turbopack_context__.k.signature(), _s25 = __turbopack_context__.k.signature(), _s26 = __turbopack_context__.k.signature(), _s27 = __turbopack_context__.k.signature(), _s28 = __turbopack_context__.k.signature(), _s29 = __turbopack_context__.k.signature(), _s30 = __turbopack_context__.k.signature(), _s31 = __turbopack_context__.k.signature(), _s32 = __turbopack_context__.k.signature(), _s33 = __turbopack_context__.k.signature(), _s34 = __turbopack_context__.k.signature(), _s35 = __turbopack_context__.k.signature(), _s36 = __turbopack_context__.k.signature(), _s37 = __turbopack_context__.k.signature(), _s38 = __turbopack_context__.k.signature(), _s39 = __turbopack_context__.k.signature(), _s40 = __turbopack_context__.k.signature(), _s41 = __turbopack_context__.k.signature(), _s42 = __turbopack_context__.k.signature(), _s43 = __turbopack_context__.k.signature(), _s44 = __turbopack_context__.k.signature(), _s45 = __turbopack_context__.k.signature(), _s46 = __turbopack_context__.k.signature(), _s47 = __turbopack_context__.k.signature(), _s48 = __turbopack_context__.k.signature(), _s49 = __turbopack_context__.k.signature(), _s50 = __turbopack_context__.k.signature(), _s51 = __turbopack_context__.k.signature(), _s52 = __turbopack_context__.k.signature(), _s53 = __turbopack_context__.k.signature(), _s54 = __turbopack_context__.k.signature(), _s55 = __turbopack_context__.k.signature(), _s56 = __turbopack_context__.k.signature(), _s57 = __turbopack_context__.k.signature(), _s58 = __turbopack_context__.k.signature(), _s59 = __turbopack_context__.k.signature(), _s60 = __turbopack_context__.k.signature(), _s61 = __turbopack_context__.k.signature(), _s62 = __turbopack_context__.k.signature(), _s63 = __turbopack_context__.k.signature(), _s64 = __turbopack_context__.k.signature(), _s65 = __turbopack_context__.k.signature(), _s66 = __turbopack_context__.k.signature(), _s67 = __turbopack_context__.k.signature(), _s68 = __turbopack_context__.k.signature(), _s69 = __turbopack_context__.k.signature(), _s70 = __turbopack_context__.k.signature(), _s71 = __turbopack_context__.k.signature(), _s72 = __turbopack_context__.k.signature(), _s73 = __turbopack_context__.k.signature(), _s74 = __turbopack_context__.k.signature(), _s75 = __turbopack_context__.k.signature(), _s76 = __turbopack_context__.k.signature(), _s77 = __turbopack_context__.k.signature(), _s78 = __turbopack_context__.k.signature(), _s79 = __turbopack_context__.k.signature(), _s80 = __turbopack_context__.k.signature(), _s81 = __turbopack_context__.k.signature(), _s82 = __turbopack_context__.k.signature(), _s83 = __turbopack_context__.k.signature(), _s84 = __turbopack_context__.k.signature(), _s85 = __turbopack_context__.k.signature(), _s86 = __turbopack_context__.k.signature(), _s87 = __turbopack_context__.k.signature(), _s88 = __turbopack_context__.k.signature(), _s89 = __turbopack_context__.k.signature(), _s90 = __turbopack_context__.k.signature(), _s91 = __turbopack_context__.k.signature(), _s92 = __turbopack_context__.k.signature(), _s93 = __turbopack_context__.k.signature();
 ;
 ;
 const defaultOptions = {};
@@ -2081,20 +2229,188 @@ _s6(useVerifyAccountMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() 
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"]
     ];
 });
+const ChangeChatSettingsDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["gql"]`
+    mutation ChangeChatSettings($data: ChangeChatSettingsInput!) {
+  changeChatSettings(data: $data)
+}
+    `;
+function useChangeChatSettingsMutation(baseOptions) {
+    _s7();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"](ChangeChatSettingsDocument, options);
+}
+_s7(useChangeChatSettingsMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"]
+    ];
+});
+const SendChatMessageDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["gql"]`
+    mutation SendChatMessage($data: SendMessageInput!) {
+  sendMessage(data: $data) {
+    streamId
+  }
+}
+    `;
+function useSendChatMessageMutation(baseOptions) {
+    _s8();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"](SendChatMessageDocument, options);
+}
+_s8(useSendChatMessageMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"]
+    ];
+});
+const FollowChannelDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["gql"]`
+    mutation FollowChannel($channelId: String!) {
+  followChannel(channelId: $channelId)
+}
+    `;
+function useFollowChannelMutation(baseOptions) {
+    _s9();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"](FollowChannelDocument, options);
+}
+_s9(useFollowChannelMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"]
+    ];
+});
+const UnfollowChannelDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["gql"]`
+    mutation UnfollowChannel($channelId: String!) {
+  unfollowChannel(channelId: $channelId)
+}
+    `;
+function useUnfollowChannelMutation(baseOptions) {
+    _s10();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"](UnfollowChannelDocument, options);
+}
+_s10(useUnfollowChannelMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"]
+    ];
+});
+const CreateSponsorShipPlanDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["gql"]`
+    mutation CreateSponsorShipPlan($data: CreatePlanInput!) {
+  createSponsorshipPlan(data: $data)
+}
+    `;
+function useCreateSponsorShipPlanMutation(baseOptions) {
+    _s11();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"](CreateSponsorShipPlanDocument, options);
+}
+_s11(useCreateSponsorShipPlanMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"]
+    ];
+});
+const RemoveSponsorShipPlanDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["gql"]`
+    mutation RemoveSponsorShipPlan($planId: String!) {
+  removeSponsorshipPlan(planId: $planId)
+}
+    `;
+function useRemoveSponsorShipPlanMutation(baseOptions) {
+    _s12();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"](RemoveSponsorShipPlanDocument, options);
+}
+_s12(useRemoveSponsorShipPlanMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"]
+    ];
+});
+const MakePaymentDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["gql"]`
+    mutation MakePayment($planId: String!) {
+  makePayment(planId: $planId) {
+    url
+  }
+}
+    `;
+function useMakePaymentMutation(baseOptions) {
+    _s13();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"](MakePaymentDocument, options);
+}
+_s13(useMakePaymentMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"]
+    ];
+});
+const CreateIngressDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["gql"]`
+    mutation CreateIngress($ingressType: Float!) {
+  createIngress(ingressType: $ingressType)
+}
+    `;
+function useCreateIngressMutation(baseOptions) {
+    _s14();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"](CreateIngressDocument, options);
+}
+_s14(useCreateIngressMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"]
+    ];
+});
+const GenerateStreamTokenDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["gql"]`
+    mutation GenerateStreamToken($data: GenerateStreamTokenInput!) {
+  generateStreamToken(data: $data) {
+    token
+  }
+}
+    `;
+function useGenerateStreamTokenMutation(baseOptions) {
+    _s15();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"](GenerateStreamTokenDocument, options);
+}
+_s15(useGenerateStreamTokenMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"]
+    ];
+});
 const ChangeEmailDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["gql"]`
     mutation ChangeEmail($data: ChangeEmailInput!) {
   changeEmail(data: $data)
 }
     `;
 function useChangeEmailMutation(baseOptions) {
-    _s7();
+    _s16();
     const options = {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"](ChangeEmailDocument, options);
 }
-_s7(useChangeEmailMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
+_s16(useChangeEmailMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"]
     ];
@@ -2111,14 +2427,14 @@ const ChangeNotificationsSettingsDocument = __TURBOPACK__imported__module__$5b$p
 }
     `;
 function useChangeNotificationsSettingsMutation(baseOptions) {
-    _s8();
+    _s17();
     const options = {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"](ChangeNotificationsSettingsDocument, options);
 }
-_s8(useChangeNotificationsSettingsMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
+_s17(useChangeNotificationsSettingsMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"]
     ];
@@ -2129,14 +2445,14 @@ const ChangePasswordDocument = __TURBOPACK__imported__module__$5b$project$5d2f$n
 }
     `;
 function useChangePasswordMutation(baseOptions) {
-    _s9();
+    _s18();
     const options = {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"](ChangePasswordDocument, options);
 }
-_s9(useChangePasswordMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
+_s18(useChangePasswordMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"]
     ];
@@ -2147,14 +2463,14 @@ const ChangeProfileAvatarDocument = __TURBOPACK__imported__module__$5b$project$5
 }
     `;
 function useChangeProfileAvatarMutation(baseOptions) {
-    _s10();
+    _s19();
     const options = {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"](ChangeProfileAvatarDocument, options);
 }
-_s10(useChangeProfileAvatarMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
+_s19(useChangeProfileAvatarMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"]
     ];
@@ -2165,14 +2481,14 @@ const ChangeProfileInfoDocument = __TURBOPACK__imported__module__$5b$project$5d2
 }
     `;
 function useChangeProfileInfoMutation(baseOptions) {
-    _s11();
+    _s20();
     const options = {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"](ChangeProfileInfoDocument, options);
 }
-_s11(useChangeProfileInfoMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
+_s20(useChangeProfileInfoMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"]
     ];
@@ -2183,14 +2499,14 @@ const ClearSessionCookieDocument = __TURBOPACK__imported__module__$5b$project$5d
 }
     `;
 function useClearSessionCookieMutation(baseOptions) {
-    _s12();
+    _s21();
     const options = {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"](ClearSessionCookieDocument, options);
 }
-_s12(useClearSessionCookieMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
+_s21(useClearSessionCookieMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"]
     ];
@@ -2201,14 +2517,14 @@ const CreateSocialLinkDocument = __TURBOPACK__imported__module__$5b$project$5d2f
 }
     `;
 function useCreateSocialLinkMutation(baseOptions) {
-    _s13();
+    _s22();
     const options = {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"](CreateSocialLinkDocument, options);
 }
-_s13(useCreateSocialLinkMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
+_s22(useCreateSocialLinkMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"]
     ];
@@ -2219,14 +2535,14 @@ const DisableTotpDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node
 }
     `;
 function useDisableTotpMutation(baseOptions) {
-    _s14();
+    _s23();
     const options = {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"](DisableTotpDocument, options);
 }
-_s14(useDisableTotpMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
+_s23(useDisableTotpMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"]
     ];
@@ -2237,14 +2553,14 @@ const EnableTotpDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_
 }
     `;
 function useEnableTotpMutation(baseOptions) {
-    _s15();
+    _s24();
     const options = {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"](EnableTotpDocument, options);
 }
-_s15(useEnableTotpMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
+_s24(useEnableTotpMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"]
     ];
@@ -2255,14 +2571,14 @@ const RemoveProfileAvatarDocument = __TURBOPACK__imported__module__$5b$project$5
 }
     `;
 function useRemoveProfileAvatarMutation(baseOptions) {
-    _s16();
+    _s25();
     const options = {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"](RemoveProfileAvatarDocument, options);
 }
-_s16(useRemoveProfileAvatarMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
+_s25(useRemoveProfileAvatarMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"]
     ];
@@ -2273,14 +2589,14 @@ const RemoveSessionDocument = __TURBOPACK__imported__module__$5b$project$5d2f$no
 }
     `;
 function useRemoveSessionMutation(baseOptions) {
-    _s17();
+    _s26();
     const options = {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"](RemoveSessionDocument, options);
 }
-_s17(useRemoveSessionMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
+_s26(useRemoveSessionMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"]
     ];
@@ -2291,14 +2607,14 @@ const RemoveSocialLinkDocument = __TURBOPACK__imported__module__$5b$project$5d2f
 }
     `;
 function useRemoveSocialLinkMutation(baseOptions) {
-    _s18();
+    _s27();
     const options = {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"](RemoveSocialLinkDocument, options);
 }
-_s18(useRemoveSocialLinkMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
+_s27(useRemoveSocialLinkMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"]
     ];
@@ -2309,14 +2625,14 @@ const ReorderSocialLinksDocument = __TURBOPACK__imported__module__$5b$project$5d
 }
     `;
 function useReorderSocialLinksMutation(baseOptions) {
-    _s19();
+    _s28();
     const options = {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"](ReorderSocialLinksDocument, options);
 }
-_s19(useReorderSocialLinksMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
+_s28(useReorderSocialLinksMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"]
     ];
@@ -2327,16 +2643,250 @@ const UpdateSocialLinkDocument = __TURBOPACK__imported__module__$5b$project$5d2f
 }
     `;
 function useUpdateSocialLinkMutation(baseOptions) {
-    _s20();
+    _s29();
     const options = {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"](UpdateSocialLinkDocument, options);
 }
-_s20(useUpdateSocialLinkMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
+_s29(useUpdateSocialLinkMutation, "wwwtpB20p0aLiHIvSy5P98MwIUg=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMutation"]
+    ];
+});
+const FindAllCategoriesDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["gql"]`
+    query FindAllCategories {
+  findAllCategories {
+    title
+    slug
+    thumbnailUrl
+  }
+}
+    `;
+function useFindAllCategoriesQuery(baseOptions) {
+    _s30();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"](FindAllCategoriesDocument, options);
+}
+_s30(useFindAllCategoriesQuery, "4ZpngI1uv+Uo3WQHEZmTQ5FNM+k=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"]
+    ];
+});
+function useFindAllCategoriesLazyQuery(baseOptions) {
+    _s31();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"](FindAllCategoriesDocument, options);
+}
+_s31(useFindAllCategoriesLazyQuery, "On+3mFuZjiEOS3MQLgFXtHkppJ4=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"]
+    ];
+});
+function useFindAllCategoriesSuspenseQuery(baseOptions) {
+    _s32();
+    const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindAllCategoriesDocument, options);
+}
+_s32(useFindAllCategoriesSuspenseQuery, "wenOueM1EC87NIZJSyP2AsMhIMU=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"]
+    ];
+});
+const FindCategoryBySlugDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["gql"]`
+    query FindCategoryBySlug($slug: String!) {
+  findCategoryBySlug(slug: $slug) {
+    title
+    thumbnailUrl
+    description
+    streams {
+      title
+      thumbnailUrl
+      isLive
+      user {
+        username
+        avatar
+        isVerified
+      }
+      category {
+        title
+        slug
+      }
+    }
+  }
+}
+    `;
+function useFindCategoryBySlugQuery(baseOptions) {
+    _s33();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"](FindCategoryBySlugDocument, options);
+}
+_s33(useFindCategoryBySlugQuery, "4ZpngI1uv+Uo3WQHEZmTQ5FNM+k=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"]
+    ];
+});
+function useFindCategoryBySlugLazyQuery(baseOptions) {
+    _s34();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"](FindCategoryBySlugDocument, options);
+}
+_s34(useFindCategoryBySlugLazyQuery, "On+3mFuZjiEOS3MQLgFXtHkppJ4=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"]
+    ];
+});
+function useFindCategoryBySlugSuspenseQuery(baseOptions) {
+    _s35();
+    const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindCategoryBySlugDocument, options);
+}
+_s35(useFindCategoryBySlugSuspenseQuery, "wenOueM1EC87NIZJSyP2AsMhIMU=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"]
+    ];
+});
+const FindRandomCategoriesDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["gql"]`
+    query FindRandomCategories {
+  findRandomCategories {
+    title
+    slug
+    thumbnailUrl
+  }
+}
+    `;
+function useFindRandomCategoriesQuery(baseOptions) {
+    _s36();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"](FindRandomCategoriesDocument, options);
+}
+_s36(useFindRandomCategoriesQuery, "4ZpngI1uv+Uo3WQHEZmTQ5FNM+k=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"]
+    ];
+});
+function useFindRandomCategoriesLazyQuery(baseOptions) {
+    _s37();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"](FindRandomCategoriesDocument, options);
+}
+_s37(useFindRandomCategoriesLazyQuery, "On+3mFuZjiEOS3MQLgFXtHkppJ4=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"]
+    ];
+});
+function useFindRandomCategoriesSuspenseQuery(baseOptions) {
+    _s38();
+    const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindRandomCategoriesDocument, options);
+}
+_s38(useFindRandomCategoriesSuspenseQuery, "wenOueM1EC87NIZJSyP2AsMhIMU=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"]
+    ];
+});
+const FindChannelByUsernameDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["gql"]`
+    query FindChannelByUsername($username: String!) {
+  findChannelByUsername(username: $username) {
+    id
+    displayName
+    username
+    avatar
+    isVerified
+    bio
+    socialLinks {
+      title
+      url
+    }
+    stream {
+      id
+      title
+      thumbnailUrl
+      isLive
+      isChatEnabled
+      isChatFollowersOnly
+      isChatPremiumFollowersOnly
+      category {
+        title
+      }
+    }
+    sponsrshipPlans {
+      id
+      title
+      description
+      price
+    }
+    followings {
+      id
+    }
+  }
+}
+    `;
+function useFindChannelByUsernameQuery(baseOptions) {
+    _s39();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"](FindChannelByUsernameDocument, options);
+}
+_s39(useFindChannelByUsernameQuery, "4ZpngI1uv+Uo3WQHEZmTQ5FNM+k=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"]
+    ];
+});
+function useFindChannelByUsernameLazyQuery(baseOptions) {
+    _s40();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"](FindChannelByUsernameDocument, options);
+}
+_s40(useFindChannelByUsernameLazyQuery, "On+3mFuZjiEOS3MQLgFXtHkppJ4=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"]
+    ];
+});
+function useFindChannelByUsernameSuspenseQuery(baseOptions) {
+    _s41();
+    const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindChannelByUsernameDocument, options);
+}
+_s41(useFindChannelByUsernameSuspenseQuery, "wenOueM1EC87NIZJSyP2AsMhIMU=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"]
     ];
 });
 const FindRecommendedChannelsDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["gql"]`
@@ -2352,40 +2902,504 @@ const FindRecommendedChannelsDocument = __TURBOPACK__imported__module__$5b$proje
 }
     `;
 function useFindRecommendedChannelsQuery(baseOptions) {
-    _s21();
+    _s42();
     const options = {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"](FindRecommendedChannelsDocument, options);
 }
-_s21(useFindRecommendedChannelsQuery, "4ZpngI1uv+Uo3WQHEZmTQ5FNM+k=", false, function() {
+_s42(useFindRecommendedChannelsQuery, "4ZpngI1uv+Uo3WQHEZmTQ5FNM+k=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"]
     ];
 });
 function useFindRecommendedChannelsLazyQuery(baseOptions) {
-    _s22();
+    _s43();
     const options = {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"](FindRecommendedChannelsDocument, options);
 }
-_s22(useFindRecommendedChannelsLazyQuery, "On+3mFuZjiEOS3MQLgFXtHkppJ4=", false, function() {
+_s43(useFindRecommendedChannelsLazyQuery, "On+3mFuZjiEOS3MQLgFXtHkppJ4=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"]
     ];
 });
 function useFindRecommendedChannelsSuspenseQuery(baseOptions) {
-    _s23();
+    _s44();
     const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindRecommendedChannelsDocument, options);
 }
-_s23(useFindRecommendedChannelsSuspenseQuery, "wenOueM1EC87NIZJSyP2AsMhIMU=", false, function() {
+_s44(useFindRecommendedChannelsSuspenseQuery, "wenOueM1EC87NIZJSyP2AsMhIMU=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"]
+    ];
+});
+const FindSponsorsByChannelDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["gql"]`
+    query FindSponsorsByChannel($channelId: String!) {
+  findSponsorsByChannel(channelId: $channelId) {
+    user {
+      id
+      username
+      avatar
+    }
+  }
+}
+    `;
+function useFindSponsorsByChannelQuery(baseOptions) {
+    _s45();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"](FindSponsorsByChannelDocument, options);
+}
+_s45(useFindSponsorsByChannelQuery, "4ZpngI1uv+Uo3WQHEZmTQ5FNM+k=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"]
+    ];
+});
+function useFindSponsorsByChannelLazyQuery(baseOptions) {
+    _s46();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"](FindSponsorsByChannelDocument, options);
+}
+_s46(useFindSponsorsByChannelLazyQuery, "On+3mFuZjiEOS3MQLgFXtHkppJ4=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"]
+    ];
+});
+function useFindSponsorsByChannelSuspenseQuery(baseOptions) {
+    _s47();
+    const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindSponsorsByChannelDocument, options);
+}
+_s47(useFindSponsorsByChannelSuspenseQuery, "wenOueM1EC87NIZJSyP2AsMhIMU=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"]
+    ];
+});
+const FindChatMessagesByStreamDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["gql"]`
+    query FindChatMessagesByStream($streamId: String!) {
+  findChatMessagesByStream(streamId: $streamId) {
+    createdAt
+    text
+    user {
+      id
+      username
+    }
+  }
+}
+    `;
+function useFindChatMessagesByStreamQuery(baseOptions) {
+    _s48();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"](FindChatMessagesByStreamDocument, options);
+}
+_s48(useFindChatMessagesByStreamQuery, "4ZpngI1uv+Uo3WQHEZmTQ5FNM+k=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"]
+    ];
+});
+function useFindChatMessagesByStreamLazyQuery(baseOptions) {
+    _s49();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"](FindChatMessagesByStreamDocument, options);
+}
+_s49(useFindChatMessagesByStreamLazyQuery, "On+3mFuZjiEOS3MQLgFXtHkppJ4=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"]
+    ];
+});
+function useFindChatMessagesByStreamSuspenseQuery(baseOptions) {
+    _s50();
+    const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindChatMessagesByStreamDocument, options);
+}
+_s50(useFindChatMessagesByStreamSuspenseQuery, "wenOueM1EC87NIZJSyP2AsMhIMU=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"]
+    ];
+});
+const FindMyFollowersDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["gql"]`
+    query FindMyFollowers {
+  findMyFollowers {
+    createdAt
+    follower {
+      avatar
+      username
+      isVerified
+    }
+  }
+}
+    `;
+function useFindMyFollowersQuery(baseOptions) {
+    _s51();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"](FindMyFollowersDocument, options);
+}
+_s51(useFindMyFollowersQuery, "4ZpngI1uv+Uo3WQHEZmTQ5FNM+k=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"]
+    ];
+});
+function useFindMyFollowersLazyQuery(baseOptions) {
+    _s52();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"](FindMyFollowersDocument, options);
+}
+_s52(useFindMyFollowersLazyQuery, "On+3mFuZjiEOS3MQLgFXtHkppJ4=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"]
+    ];
+});
+function useFindMyFollowersSuspenseQuery(baseOptions) {
+    _s53();
+    const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindMyFollowersDocument, options);
+}
+_s53(useFindMyFollowersSuspenseQuery, "wenOueM1EC87NIZJSyP2AsMhIMU=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"]
+    ];
+});
+const FindMyFollowingsDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["gql"]`
+    query FindMyFollowings {
+  findMyFollowings {
+    createdAt
+    followingId
+  }
+}
+    `;
+function useFindMyFollowingsQuery(baseOptions) {
+    _s54();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"](FindMyFollowingsDocument, options);
+}
+_s54(useFindMyFollowingsQuery, "4ZpngI1uv+Uo3WQHEZmTQ5FNM+k=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"]
+    ];
+});
+function useFindMyFollowingsLazyQuery(baseOptions) {
+    _s55();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"](FindMyFollowingsDocument, options);
+}
+_s55(useFindMyFollowingsLazyQuery, "On+3mFuZjiEOS3MQLgFXtHkppJ4=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"]
+    ];
+});
+function useFindMyFollowingsSuspenseQuery(baseOptions) {
+    _s56();
+    const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindMyFollowingsDocument, options);
+}
+_s56(useFindMyFollowingsSuspenseQuery, "wenOueM1EC87NIZJSyP2AsMhIMU=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"]
+    ];
+});
+const FindMySponsorshipPlansDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["gql"]`
+    query FindMySponsorshipPlans {
+  findMySponsorshipPlans {
+    id
+    createdAt
+    title
+    price
+  }
+}
+    `;
+function useFindMySponsorshipPlansQuery(baseOptions) {
+    _s57();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"](FindMySponsorshipPlansDocument, options);
+}
+_s57(useFindMySponsorshipPlansQuery, "4ZpngI1uv+Uo3WQHEZmTQ5FNM+k=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"]
+    ];
+});
+function useFindMySponsorshipPlansLazyQuery(baseOptions) {
+    _s58();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"](FindMySponsorshipPlansDocument, options);
+}
+_s58(useFindMySponsorshipPlansLazyQuery, "On+3mFuZjiEOS3MQLgFXtHkppJ4=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"]
+    ];
+});
+function useFindMySponsorshipPlansSuspenseQuery(baseOptions) {
+    _s59();
+    const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindMySponsorshipPlansDocument, options);
+}
+_s59(useFindMySponsorshipPlansSuspenseQuery, "wenOueM1EC87NIZJSyP2AsMhIMU=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"]
+    ];
+});
+const FindMySponsorsDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["gql"]`
+    query FindMySponsors {
+  findMySponsors {
+    expiresAt
+    user {
+      username
+      avatar
+      isVerified
+    }
+    plan {
+      title
+    }
+  }
+}
+    `;
+function useFindMySponsorsQuery(baseOptions) {
+    _s60();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"](FindMySponsorsDocument, options);
+}
+_s60(useFindMySponsorsQuery, "4ZpngI1uv+Uo3WQHEZmTQ5FNM+k=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"]
+    ];
+});
+function useFindMySponsorsLazyQuery(baseOptions) {
+    _s61();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"](FindMySponsorsDocument, options);
+}
+_s61(useFindMySponsorsLazyQuery, "On+3mFuZjiEOS3MQLgFXtHkppJ4=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"]
+    ];
+});
+function useFindMySponsorsSuspenseQuery(baseOptions) {
+    _s62();
+    const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindMySponsorsDocument, options);
+}
+_s62(useFindMySponsorsSuspenseQuery, "wenOueM1EC87NIZJSyP2AsMhIMU=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"]
+    ];
+});
+const FindMyTransactionsDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["gql"]`
+    query FindMyTransactions {
+  findMyTransactions {
+    createdAt
+    status
+    amount
+  }
+}
+    `;
+function useFindMyTransactionsQuery(baseOptions) {
+    _s63();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"](FindMyTransactionsDocument, options);
+}
+_s63(useFindMyTransactionsQuery, "4ZpngI1uv+Uo3WQHEZmTQ5FNM+k=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"]
+    ];
+});
+function useFindMyTransactionsLazyQuery(baseOptions) {
+    _s64();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"](FindMyTransactionsDocument, options);
+}
+_s64(useFindMyTransactionsLazyQuery, "On+3mFuZjiEOS3MQLgFXtHkppJ4=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"]
+    ];
+});
+function useFindMyTransactionsSuspenseQuery(baseOptions) {
+    _s65();
+    const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindMyTransactionsDocument, options);
+}
+_s65(useFindMyTransactionsSuspenseQuery, "wenOueM1EC87NIZJSyP2AsMhIMU=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"]
+    ];
+});
+const FindAllStreamsDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["gql"]`
+    query FindAllStreams($filters: FiltersInput!) {
+  findAllStreams(filters: $filters) {
+    title
+    thumbnailUrl
+    isLive
+    user {
+      username
+      avatar
+      isVerified
+    }
+    category {
+      title
+      slug
+    }
+  }
+}
+    `;
+function useFindAllStreamsQuery(baseOptions) {
+    _s66();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"](FindAllStreamsDocument, options);
+}
+_s66(useFindAllStreamsQuery, "4ZpngI1uv+Uo3WQHEZmTQ5FNM+k=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"]
+    ];
+});
+function useFindAllStreamsLazyQuery(baseOptions) {
+    _s67();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"](FindAllStreamsDocument, options);
+}
+_s67(useFindAllStreamsLazyQuery, "On+3mFuZjiEOS3MQLgFXtHkppJ4=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"]
+    ];
+});
+function useFindAllStreamsSuspenseQuery(baseOptions) {
+    _s68();
+    const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindAllStreamsDocument, options);
+}
+_s68(useFindAllStreamsSuspenseQuery, "wenOueM1EC87NIZJSyP2AsMhIMU=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"]
+    ];
+});
+const FindRandomStreamsDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["gql"]`
+    query FindRandomStreams {
+  findRandomStreams {
+    title
+    thumbnailUrl
+    isLive
+    user {
+      username
+      avatar
+      isVerified
+    }
+    category {
+      title
+      slug
+    }
+  }
+}
+    `;
+function useFindRandomStreamsQuery(baseOptions) {
+    _s69();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"](FindRandomStreamsDocument, options);
+}
+_s69(useFindRandomStreamsQuery, "4ZpngI1uv+Uo3WQHEZmTQ5FNM+k=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"]
+    ];
+});
+function useFindRandomStreamsLazyQuery(baseOptions) {
+    _s70();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"](FindRandomStreamsDocument, options);
+}
+_s70(useFindRandomStreamsLazyQuery, "On+3mFuZjiEOS3MQLgFXtHkppJ4=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"]
+    ];
+});
+function useFindRandomStreamsSuspenseQuery(baseOptions) {
+    _s71();
+    const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindRandomStreamsDocument, options);
+}
+_s71(useFindRandomStreamsSuspenseQuery, "wenOueM1EC87NIZJSyP2AsMhIMU=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"]
     ];
@@ -2412,40 +3426,40 @@ const FindCurrentSessionDocument = __TURBOPACK__imported__module__$5b$project$5d
 }
     `;
 function useFindCurrentSessionQuery(baseOptions) {
-    _s24();
+    _s72();
     const options = {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"](FindCurrentSessionDocument, options);
 }
-_s24(useFindCurrentSessionQuery, "4ZpngI1uv+Uo3WQHEZmTQ5FNM+k=", false, function() {
+_s72(useFindCurrentSessionQuery, "4ZpngI1uv+Uo3WQHEZmTQ5FNM+k=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"]
     ];
 });
 function useFindCurrentSessionLazyQuery(baseOptions) {
-    _s25();
+    _s73();
     const options = {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"](FindCurrentSessionDocument, options);
 }
-_s25(useFindCurrentSessionLazyQuery, "On+3mFuZjiEOS3MQLgFXtHkppJ4=", false, function() {
+_s73(useFindCurrentSessionLazyQuery, "On+3mFuZjiEOS3MQLgFXtHkppJ4=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"]
     ];
 });
 function useFindCurrentSessionSuspenseQuery(baseOptions) {
-    _s26();
+    _s74();
     const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindCurrentSessionDocument, options);
 }
-_s26(useFindCurrentSessionSuspenseQuery, "wenOueM1EC87NIZJSyP2AsMhIMU=", false, function() {
+_s74(useFindCurrentSessionSuspenseQuery, "wenOueM1EC87NIZJSyP2AsMhIMU=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"]
     ];
@@ -2460,40 +3474,40 @@ const FindNotificationsByUserDocument = __TURBOPACK__imported__module__$5b$proje
 }
     `;
 function useFindNotificationsByUserQuery(baseOptions) {
-    _s27();
+    _s75();
     const options = {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"](FindNotificationsByUserDocument, options);
 }
-_s27(useFindNotificationsByUserQuery, "4ZpngI1uv+Uo3WQHEZmTQ5FNM+k=", false, function() {
+_s75(useFindNotificationsByUserQuery, "4ZpngI1uv+Uo3WQHEZmTQ5FNM+k=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"]
     ];
 });
 function useFindNotificationsByUserLazyQuery(baseOptions) {
-    _s28();
+    _s76();
     const options = {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"](FindNotificationsByUserDocument, options);
 }
-_s28(useFindNotificationsByUserLazyQuery, "On+3mFuZjiEOS3MQLgFXtHkppJ4=", false, function() {
+_s76(useFindNotificationsByUserLazyQuery, "On+3mFuZjiEOS3MQLgFXtHkppJ4=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"]
     ];
 });
 function useFindNotificationsByUserSuspenseQuery(baseOptions) {
-    _s29();
+    _s77();
     const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindNotificationsByUserDocument, options);
 }
-_s29(useFindNotificationsByUserSuspenseQuery, "wenOueM1EC87NIZJSyP2AsMhIMU=", false, function() {
+_s77(useFindNotificationsByUserSuspenseQuery, "wenOueM1EC87NIZJSyP2AsMhIMU=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"]
     ];
@@ -2504,40 +3518,40 @@ const FindNotificationsUnreadCountDocument = __TURBOPACK__imported__module__$5b$
 }
     `;
 function useFindNotificationsUnreadCountQuery(baseOptions) {
-    _s30();
+    _s78();
     const options = {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"](FindNotificationsUnreadCountDocument, options);
 }
-_s30(useFindNotificationsUnreadCountQuery, "4ZpngI1uv+Uo3WQHEZmTQ5FNM+k=", false, function() {
+_s78(useFindNotificationsUnreadCountQuery, "4ZpngI1uv+Uo3WQHEZmTQ5FNM+k=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"]
     ];
 });
 function useFindNotificationsUnreadCountLazyQuery(baseOptions) {
-    _s31();
+    _s79();
     const options = {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"](FindNotificationsUnreadCountDocument, options);
 }
-_s31(useFindNotificationsUnreadCountLazyQuery, "On+3mFuZjiEOS3MQLgFXtHkppJ4=", false, function() {
+_s79(useFindNotificationsUnreadCountLazyQuery, "On+3mFuZjiEOS3MQLgFXtHkppJ4=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"]
     ];
 });
 function useFindNotificationsUnreadCountSuspenseQuery(baseOptions) {
-    _s32();
+    _s80();
     const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindNotificationsUnreadCountDocument, options);
 }
-_s32(useFindNotificationsUnreadCountSuspenseQuery, "wenOueM1EC87NIZJSyP2AsMhIMU=", false, function() {
+_s80(useFindNotificationsUnreadCountSuspenseQuery, "wenOueM1EC87NIZJSyP2AsMhIMU=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"]
     ];
@@ -2545,11 +3559,13 @@ _s32(useFindNotificationsUnreadCountSuspenseQuery, "wenOueM1EC87NIZJSyP2AsMhIMU=
 const FindProfileDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["gql"]`
     query FindProfile {
   findProfile {
+    id
     username
     displayName
     email
     avatar
     bio
+    isVerified
     isTotpEnabled
     notificationSettings {
       siteNotifications
@@ -2558,45 +3574,48 @@ const FindProfileDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node
     stream {
       serverUrl
       streamKey
+      isChatEnabled
+      isChatFollowersOnly
+      isChatPremiumFollowersOnly
     }
   }
 }
     `;
 function useFindProfileQuery(baseOptions) {
-    _s33();
+    _s81();
     const options = {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"](FindProfileDocument, options);
 }
-_s33(useFindProfileQuery, "4ZpngI1uv+Uo3WQHEZmTQ5FNM+k=", false, function() {
+_s81(useFindProfileQuery, "4ZpngI1uv+Uo3WQHEZmTQ5FNM+k=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"]
     ];
 });
 function useFindProfileLazyQuery(baseOptions) {
-    _s34();
+    _s82();
     const options = {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"](FindProfileDocument, options);
 }
-_s34(useFindProfileLazyQuery, "On+3mFuZjiEOS3MQLgFXtHkppJ4=", false, function() {
+_s82(useFindProfileLazyQuery, "On+3mFuZjiEOS3MQLgFXtHkppJ4=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"]
     ];
 });
 function useFindProfileSuspenseQuery(baseOptions) {
-    _s35();
+    _s83();
     const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindProfileDocument, options);
 }
-_s35(useFindProfileSuspenseQuery, "wenOueM1EC87NIZJSyP2AsMhIMU=", false, function() {
+_s83(useFindProfileSuspenseQuery, "wenOueM1EC87NIZJSyP2AsMhIMU=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"]
     ];
@@ -2623,40 +3642,40 @@ const FindSessionsByUserDocument = __TURBOPACK__imported__module__$5b$project$5d
 }
     `;
 function useFindSessionsByUserQuery(baseOptions) {
-    _s36();
+    _s84();
     const options = {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"](FindSessionsByUserDocument, options);
 }
-_s36(useFindSessionsByUserQuery, "4ZpngI1uv+Uo3WQHEZmTQ5FNM+k=", false, function() {
+_s84(useFindSessionsByUserQuery, "4ZpngI1uv+Uo3WQHEZmTQ5FNM+k=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"]
     ];
 });
 function useFindSessionsByUserLazyQuery(baseOptions) {
-    _s37();
+    _s85();
     const options = {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"](FindSessionsByUserDocument, options);
 }
-_s37(useFindSessionsByUserLazyQuery, "On+3mFuZjiEOS3MQLgFXtHkppJ4=", false, function() {
+_s85(useFindSessionsByUserLazyQuery, "On+3mFuZjiEOS3MQLgFXtHkppJ4=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"]
     ];
 });
 function useFindSessionsByUserSuspenseQuery(baseOptions) {
-    _s38();
+    _s86();
     const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindSessionsByUserDocument, options);
 }
-_s38(useFindSessionsByUserSuspenseQuery, "wenOueM1EC87NIZJSyP2AsMhIMU=", false, function() {
+_s86(useFindSessionsByUserSuspenseQuery, "wenOueM1EC87NIZJSyP2AsMhIMU=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"]
     ];
@@ -2672,40 +3691,40 @@ const FindSocialLinksDocument = __TURBOPACK__imported__module__$5b$project$5d2f$
 }
     `;
 function useFindSocialLinksQuery(baseOptions) {
-    _s39();
+    _s87();
     const options = {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"](FindSocialLinksDocument, options);
 }
-_s39(useFindSocialLinksQuery, "4ZpngI1uv+Uo3WQHEZmTQ5FNM+k=", false, function() {
+_s87(useFindSocialLinksQuery, "4ZpngI1uv+Uo3WQHEZmTQ5FNM+k=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"]
     ];
 });
 function useFindSocialLinksLazyQuery(baseOptions) {
-    _s40();
+    _s88();
     const options = {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"](FindSocialLinksDocument, options);
 }
-_s40(useFindSocialLinksLazyQuery, "On+3mFuZjiEOS3MQLgFXtHkppJ4=", false, function() {
+_s88(useFindSocialLinksLazyQuery, "On+3mFuZjiEOS3MQLgFXtHkppJ4=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"]
     ];
 });
 function useFindSocialLinksSuspenseQuery(baseOptions) {
-    _s41();
+    _s89();
     const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"](FindSocialLinksDocument, options);
 }
-_s41(useFindSocialLinksSuspenseQuery, "wenOueM1EC87NIZJSyP2AsMhIMU=", false, function() {
+_s89(useFindSocialLinksSuspenseQuery, "wenOueM1EC87NIZJSyP2AsMhIMU=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"]
     ];
@@ -2719,42 +3738,67 @@ const GenerateTotpSecretDocument = __TURBOPACK__imported__module__$5b$project$5d
 }
     `;
 function useGenerateTotpSecretQuery(baseOptions) {
-    _s42();
+    _s90();
     const options = {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"](GenerateTotpSecretDocument, options);
 }
-_s42(useGenerateTotpSecretQuery, "4ZpngI1uv+Uo3WQHEZmTQ5FNM+k=", false, function() {
+_s90(useGenerateTotpSecretQuery, "4ZpngI1uv+Uo3WQHEZmTQ5FNM+k=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuery"]
     ];
 });
 function useGenerateTotpSecretLazyQuery(baseOptions) {
-    _s43();
+    _s91();
     const options = {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"](GenerateTotpSecretDocument, options);
 }
-_s43(useGenerateTotpSecretLazyQuery, "On+3mFuZjiEOS3MQLgFXtHkppJ4=", false, function() {
+_s91(useGenerateTotpSecretLazyQuery, "On+3mFuZjiEOS3MQLgFXtHkppJ4=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useLazyQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLazyQuery"]
     ];
 });
 function useGenerateTotpSecretSuspenseQuery(baseOptions) {
-    _s44();
+    _s92();
     const options = baseOptions === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$constants$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["skipToken"] ? baseOptions : {
         ...defaultOptions,
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"](GenerateTotpSecretDocument, options);
 }
-_s44(useGenerateTotpSecretSuspenseQuery, "wenOueM1EC87NIZJSyP2AsMhIMU=", false, function() {
+_s92(useGenerateTotpSecretSuspenseQuery, "wenOueM1EC87NIZJSyP2AsMhIMU=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSuspenseQuery$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSuspenseQuery"]
+    ];
+});
+const ChatMessageAddedDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["gql"]`
+    subscription ChatMessageAdded($streamId: String!) {
+  chatMessageAdded(streamId: $streamId) {
+    createdAt
+    text
+    user {
+      id
+      username
+    }
+  }
+}
+    `;
+function useChatMessageAddedSubscription(baseOptions) {
+    _s93();
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSubscription$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSubscription"](ChatMessageAddedDocument, options);
+}
+_s93(useChatMessageAddedSubscription, "wpUHqjcXqLAwY/8SnoVwGjhIUKk=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useSubscription$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSubscription"]
     ];
 });
 if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
@@ -4472,19 +5516,40 @@ var _s = __turbopack_context__.k.signature();
 ;
 function Search() {
     _s();
-    const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(14);
-    if ($[0] !== "4f102c20ae14506bcea599bb6652b9faa1aeb2ae06c2c998559d76ed2e046567") {
-        for(let $i = 0; $i < 14; $i += 1){
+    const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(17);
+    if ($[0] !== "2d6f53eab1190e4b1bd9adbfb447dc3e69e98aaef2e6e44e9b9a6cdabebd2523") {
+        for(let $i = 0; $i < 17; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "4f102c20ae14506bcea599bb6652b9faa1aeb2ae06c2c998559d76ed2e046567";
+        $[0] = "2d6f53eab1190e4b1bd9adbfb447dc3e69e98aaef2e6e44e9b9a6cdabebd2523";
     }
     const t = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2d$intl$2f$dist$2f$esm$2f$development$2f$react$2d$client$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useTranslations"])("layout.search");
+    const searchParams = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$navigation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSearchParams"])();
     const [searchTerm, setSearchTerm] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])("");
     const router = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$navigation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRouter"])();
     let t0;
-    if ($[1] !== router || $[2] !== searchTerm) {
-        t0 = function onSubmit(e) {
+    let t1;
+    if ($[1] !== searchParams) {
+        t0 = ({
+            "Search[useEffect()]": ()=>{
+                const currentTerm = searchParams.get("searchTerm")?.trim() ?? "";
+                setSearchTerm(currentTerm);
+            }
+        })["Search[useEffect()]"];
+        t1 = [
+            searchParams
+        ];
+        $[1] = searchParams;
+        $[2] = t0;
+        $[3] = t1;
+    } else {
+        t0 = $[2];
+        t1 = $[3];
+    }
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])(t0, t1);
+    let t2;
+    if ($[4] !== router || $[5] !== searchTerm) {
+        t2 = function onSubmit(e) {
             e.preventDefault();
             if (!searchTerm.trim()) {
                 router.push(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$libs$2f$constants$2f$links$2e$constant$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["STREAMS_LINK"]);
@@ -4492,102 +5557,103 @@ function Search() {
             }
             router.push(`${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$libs$2f$constants$2f$links$2e$constant$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["STREAMS_LINK"]}?searchTerm=${searchTerm}`);
         };
-        $[1] = router;
-        $[2] = searchTerm;
-        $[3] = t0;
-    } else {
-        t0 = $[3];
-    }
-    const onSubmit = t0;
-    let t1;
-    if ($[4] !== t) {
-        t1 = t("placeholder");
-        $[4] = t;
-        $[5] = t1;
-    } else {
-        t1 = $[5];
-    }
-    let t2;
-    if ($[6] === Symbol.for("react.memo_cache_sentinel")) {
-        t2 = ({
-            "Search[<Input>.onChange]": (e_0)=>setSearchTerm(e_0.target.value)
-        })["Search[<Input>.onChange]"];
+        $[4] = router;
+        $[5] = searchTerm;
         $[6] = t2;
     } else {
         t2 = $[6];
     }
+    const onSubmit = t2;
     let t3;
-    if ($[7] !== searchTerm || $[8] !== t1) {
-        t3 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$common$2f$Input$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Input"], {
-            placeholder: t1,
+    if ($[7] !== t) {
+        t3 = t("placeholder");
+        $[7] = t;
+        $[8] = t3;
+    } else {
+        t3 = $[8];
+    }
+    let t4;
+    if ($[9] === Symbol.for("react.memo_cache_sentinel")) {
+        t4 = ({
+            "Search[<Input>.onChange]": (e_0)=>setSearchTerm(e_0.target.value)
+        })["Search[<Input>.onChange]"];
+        $[9] = t4;
+    } else {
+        t4 = $[9];
+    }
+    let t5;
+    if ($[10] !== searchTerm || $[11] !== t3) {
+        t5 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$common$2f$Input$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Input"], {
+            placeholder: t3,
             type: "text",
             value: searchTerm,
-            onChange: t2,
+            onChange: t4,
             className: "w-full rounded-full pr-10 pl-4 lg:w-100"
         }, void 0, false, {
             fileName: "[project]/src/components/layout/header/Search.tsx",
-            lineNumber: 59,
+            lineNumber: 77,
             columnNumber: 10
         }, this);
-        $[7] = searchTerm;
-        $[8] = t1;
-        $[9] = t3;
+        $[10] = searchTerm;
+        $[11] = t3;
+        $[12] = t5;
     } else {
-        t3 = $[9];
+        t5 = $[12];
     }
-    let t4;
-    if ($[10] === Symbol.for("react.memo_cache_sentinel")) {
-        t4 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$common$2f$Button$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Button"], {
+    let t6;
+    if ($[13] === Symbol.for("react.memo_cache_sentinel")) {
+        t6 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$common$2f$Button$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Button"], {
             className: "absolute right-0.5 h-9",
             type: "submit",
             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$search$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__SearchIcon$3e$__["SearchIcon"], {
                 className: "absolute size-4.5"
             }, void 0, false, {
                 fileName: "[project]/src/components/layout/header/Search.tsx",
-                lineNumber: 68,
+                lineNumber: 86,
                 columnNumber: 67
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/components/layout/header/Search.tsx",
-            lineNumber: 68,
+            lineNumber: 86,
             columnNumber: 10
         }, this);
-        $[10] = t4;
+        $[13] = t6;
     } else {
-        t4 = $[10];
+        t6 = $[13];
     }
-    let t5;
-    if ($[11] !== onSubmit || $[12] !== t3) {
-        t5 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+    let t7;
+    if ($[14] !== onSubmit || $[15] !== t5) {
+        t7 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
             className: "ml-auto hidden lg:block",
             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("form", {
                 className: "relative flex items-center",
                 onSubmit: onSubmit,
                 children: [
-                    t3,
-                    t4
+                    t5,
+                    t6
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/layout/header/Search.tsx",
-                lineNumber: 75,
+                lineNumber: 93,
                 columnNumber: 51
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/components/layout/header/Search.tsx",
-            lineNumber: 75,
+            lineNumber: 93,
             columnNumber: 10
         }, this);
-        $[11] = onSubmit;
-        $[12] = t3;
-        $[13] = t5;
+        $[14] = onSubmit;
+        $[15] = t5;
+        $[16] = t7;
     } else {
-        t5 = $[13];
+        t7 = $[16];
     }
-    return t5;
+    return t7;
 }
-_s(Search, "jcadTjVXCxVbnUK/t+8EXzBfAS4=", false, function() {
+_s(Search, "iErUZSD5g3hUaMzP+72GuRzNxTc=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2d$intl$2f$dist$2f$esm$2f$development$2f$react$2d$client$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useTranslations"],
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$navigation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useSearchParams"],
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$navigation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRouter"]
     ];
 });
@@ -5455,11 +6521,11 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$tw$2d$merge$
 ;
 function Skeleton(t0) {
     const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(9);
-    if ($[0] !== "c546b209801f6c0592c07b32d36f645a35ac66600a878035df4d7ffd8e5c2d9b") {
+    if ($[0] !== "c0ebb03452fcffdd39e7c3483b207b1dc9d8c7ff68f6ccbdf7b680d8caf89d61") {
         for(let $i = 0; $i < 9; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "c546b209801f6c0592c07b32d36f645a35ac66600a878035df4d7ffd8e5c2d9b";
+        $[0] = "c0ebb03452fcffdd39e7c3483b207b1dc9d8c7ff68f6ccbdf7b680d8caf89d61";
     }
     let className;
     let props;
@@ -5474,7 +6540,7 @@ function Skeleton(t0) {
     }
     let t1;
     if ($[4] !== className) {
-        t1 = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$tw$2d$merge$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["cn"])("dark:bg-muted bg-card animate-pulse rounded-md", className);
+        t1 = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$tw$2d$merge$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["cn"])("dark:bg-muted bg-card animate-pulse rounded-lg", className);
         $[4] = className;
         $[5] = t1;
     } else {
@@ -5703,11 +6769,11 @@ var _s = __turbopack_context__.k.signature();
 function ChannelItem(t0) {
     _s();
     const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(6);
-    if ($[0] !== "a4ad7b5abe231ddf1b1bef4101adc20106285d233b6e626e85299c3e46d2688f") {
+    if ($[0] !== "a5e5d296c2a01c7efcd005f36788f8123ca1ee90726b64a10555d1b5b69eac9d") {
         for(let $i = 0; $i < 6; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "a4ad7b5abe231ddf1b1bef4101adc20106285d233b6e626e85299c3e46d2688f";
+        $[0] = "a5e5d296c2a01c7efcd005f36788f8123ca1ee90726b64a10555d1b5b69eac9d";
     }
     const { channel } = t0;
     const pathanme = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$navigation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["usePathname"])();
@@ -5725,7 +6791,7 @@ function ChannelItem(t0) {
                 className: "w-ful mt-3 flex items-center justify-center",
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$elements$2f$ChannelAvatar$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                     channel: channel,
-                    isLive: channel.stream.isLive
+                    isLive: channel.stream?.isLive
                 }, void 0, false, {
                     fileName: "[project]/src/components/layout/sidebar/ChannelItem.tsx",
                     lineNumber: 37,
@@ -5751,11 +6817,11 @@ function ChannelItem(t0) {
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$elements$2f$ChannelAvatar$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                         size: "sm",
                         channel: channel,
-                        isLive: channel.stream.isLive
+                        isLive: channel.stream?.isLive
                     }, void 0, false, {
                         fileName: "[project]/src/components/layout/sidebar/ChannelItem.tsx",
                         lineNumber: 37,
-                        columnNumber: 424
+                        columnNumber: 425
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
                         className: "truncate pr-2 pl-3",
@@ -5763,37 +6829,37 @@ function ChannelItem(t0) {
                     }, void 0, false, {
                         fileName: "[project]/src/components/layout/sidebar/ChannelItem.tsx",
                         lineNumber: 37,
-                        columnNumber: 500
+                        columnNumber: 502
                     }, this),
                     channel.isVerified && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$elements$2f$ChannelVerified$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                         size: "sm"
                     }, void 0, false, {
                         fileName: "[project]/src/components/layout/sidebar/ChannelItem.tsx",
                         lineNumber: 37,
-                        columnNumber: 581
+                        columnNumber: 583
                     }, this),
-                    channel.stream.isLive && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                    channel.stream?.isLive && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "absolute right-5",
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$elements$2f$LiveBadge$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                             fileName: "[project]/src/components/layout/sidebar/ChannelItem.tsx",
                             lineNumber: 37,
-                            columnNumber: 671
+                            columnNumber: 674
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/layout/sidebar/ChannelItem.tsx",
                         lineNumber: 37,
-                        columnNumber: 637
+                        columnNumber: 640
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/layout/sidebar/ChannelItem.tsx",
                 lineNumber: 37,
-                columnNumber: 361
+                columnNumber: 362
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/components/layout/sidebar/ChannelItem.tsx",
             lineNumber: 37,
-            columnNumber: 248
+            columnNumber: 249
         }, this);
         $[1] = channel;
         $[2] = channelRoute;
@@ -5814,11 +6880,11 @@ _s(ChannelItem, "aUiWCseaRGVdStf5pqxZEhmvCrU=", false, function() {
 _c = ChannelItem;
 function ChannelAvatarSkeleton() {
     const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(2);
-    if ($[0] !== "a4ad7b5abe231ddf1b1bef4101adc20106285d233b6e626e85299c3e46d2688f") {
+    if ($[0] !== "a5e5d296c2a01c7efcd005f36788f8123ca1ee90726b64a10555d1b5b69eac9d") {
         for(let $i = 0; $i < 2; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "a4ad7b5abe231ddf1b1bef4101adc20106285d233b6e626e85299c3e46d2688f";
+        $[0] = "a5e5d296c2a01c7efcd005f36788f8123ca1ee90726b64a10555d1b5b69eac9d";
     }
     let t0;
     if ($[1] === Symbol.for("react.memo_cache_sentinel")) {

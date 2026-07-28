@@ -1,0 +1,35 @@
+query FindChannelByUsername($username: String!) {
+	findChannelByUsername(username: $username) {
+		id
+		displayName
+		username
+		avatar
+		isVerified
+		bio
+		socialLinks {
+			title
+			url
+		}
+		stream {
+			id
+			title
+			thumbnailUrl
+			isLive
+			isChatEnabled
+			isChatFollowersOnly
+			isChatPremiumFollowersOnly
+			category {
+				title
+			}
+		}
+		sponsrshipPlans {
+			id
+			title
+			description
+			price
+		}
+		followings {
+			id
+		}
+	}
+}

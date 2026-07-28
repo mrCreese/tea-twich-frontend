@@ -94,7 +94,7 @@ const KEYS_LINK = DASHBOARD_LINK + '/keys';
 const CHAT_LINK = DASHBOARD_LINK + '/chat';
 const FOLLOWERS_LINK = DASHBOARD_LINK + '/followers';
 const SPONSORS_LINK = DASHBOARD_LINK + '/sponsors';
-const PREMIUM_LINK = DASHBOARD_LINK + '/premium';
+const PREMIUM_LINK = DASHBOARD_LINK + '/plans';
 const TRANSACTIONS_LINK = DASHBOARD_LINK + '/transactions';
 const TELEGRAM_BOT = 'https://t.me/teastreamcreese_bot?start=';
 }),

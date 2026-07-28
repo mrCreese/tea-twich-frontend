@@ -1,0 +1,10 @@
+query FindMyFollowers {
+    findMyFollowers{
+        createdAt
+        follower{
+          avatar
+          username
+          isVerified
+        }
+    }
+}
