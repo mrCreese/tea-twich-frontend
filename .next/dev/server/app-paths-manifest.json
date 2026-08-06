@@ -1,4 +1,6 @@
 {
   "/(site)/[username]/page": "app/(site)/[username]/page.js",
-  "/(site)/page": "app/(site)/page.js"
+  "/(site)/page": "app/(site)/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/manifest.webmanifest/route": "app/manifest.webmanifest/route.js"
 }

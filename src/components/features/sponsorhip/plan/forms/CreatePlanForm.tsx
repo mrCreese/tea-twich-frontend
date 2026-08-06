@@ -22,21 +22,12 @@ import {
 	FormLabel
 } from '@/components/ui/common/Form';
 import { Input } from '@/components/ui/common/Input';
-import {
-	Select,
-	SelectContent,
-	SelectItem,
-	SelectTrigger,
-	SelectValue
-} from '@/components/ui/common/Select';
 import { Textarea } from '@/components/ui/common/Textarea';
 
 import {
 	useCreateSponsorShipPlanMutation,
 	useFindMySponsorshipPlansQuery
 } from '@/graphql/generated/output';
-
-import useCurrent from '@/hooks/useCurrent';
 
 import {
 	type TypeCreatePlanSchema,

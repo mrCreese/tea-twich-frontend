@@ -71,6 +71,10 @@ async function ChannelPage(props: Props) {
 
 	const { channel } = await findChannelByUsername(params);
 
+	if (!channel) {
+		notFound();
+	}
+
 	return <StreamOverview channel={channel} />;
 }
 

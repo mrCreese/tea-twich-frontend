@@ -8,7 +8,15 @@ const nextConfig: NextConfig = {
 	reactCompiler: true,
 	reactStrictMode: true,
 	images: {
-		remotePatterns: [{ protocol: 'http', hostname: 'localhost' }]
+		dangerouslyAllowLocalIP: true,
+		remotePatterns: [
+			{
+				protocol: 'http',
+				hostname: 'localhost',
+				port: '9000',
+				pathname: '/twitch-copy-files/**'
+			}
+		]
 	}
 };
 

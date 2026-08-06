@@ -2,6 +2,8 @@ import { Skeleton } from '@/components/ui/common/Skeleton';
 
 import type { FindChannelByUsernameQuery } from '@/graphql/generated/output';
 
+import StreamSettings from '../../settings/StreamSettings';
+
 import FollowButton from './FollowButton';
 import SharedActions from './SharedActions';
 import SupportButton from './SupportButton';
@@ -17,6 +19,7 @@ function StreamActions({ channel }: Props) {
 			{channel.isVerified && !!channel.sponsrshipPlans?.length && (
 				<SupportButton channel={channel} />
 			)}
+			<StreamSettings channel={channel} />
 			<SharedActions channel={channel} />
 		</div>
 	);

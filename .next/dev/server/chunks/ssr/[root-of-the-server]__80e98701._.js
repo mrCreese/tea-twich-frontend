@@ -615,6 +615,10 @@ __turbopack_context__.s([
     ()=>ChangeProfileAvatarDocument,
     "ChangeProfileInfoDocument",
     ()=>ChangeProfileInfoDocument,
+    "ChangeStreamInfoDocument",
+    ()=>ChangeStreamInfoDocument,
+    "ChangeStreamThumbnailDocument",
+    ()=>ChangeStreamThumbnailDocument,
     "ChatMessageAddedDocument",
     ()=>ChatMessageAddedDocument,
     "ClearSessionCookieDocument",
@@ -697,6 +701,8 @@ __turbopack_context__.s([
     ()=>RemoveSocialLinkDocument,
     "RemoveSponsorShipPlanDocument",
     ()=>RemoveSponsorShipPlanDocument,
+    "RemoveStreamThumbnailDocument",
+    ()=>RemoveStreamThumbnailDocument,
     "ReorderSocialLinksDocument",
     ()=>ReorderSocialLinksDocument,
     "ResetPasswordDocument",
@@ -723,6 +729,10 @@ __turbopack_context__.s([
     ()=>useChangeProfileAvatarMutation,
     "useChangeProfileInfoMutation",
     ()=>useChangeProfileInfoMutation,
+    "useChangeStreamInfoMutation",
+    ()=>useChangeStreamInfoMutation,
+    "useChangeStreamThumbnailMutation",
+    ()=>useChangeStreamThumbnailMutation,
     "useChatMessageAddedSubscription",
     ()=>useChatMessageAddedSubscription,
     "useClearSessionCookieMutation",
@@ -887,6 +897,8 @@ __turbopack_context__.s([
     ()=>useRemoveSocialLinkMutation,
     "useRemoveSponsorShipPlanMutation",
     ()=>useRemoveSponsorShipPlanMutation,
+    "useRemoveStreamThumbnailMutation",
+    ()=>useRemoveStreamThumbnailMutation,
     "useReorderSocialLinksMutation",
     ()=>useReorderSocialLinksMutation,
     "useResetPasswordMutation",
@@ -1109,6 +1121,30 @@ function useMakePaymentMutation(baseOptions) {
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMutation"](MakePaymentDocument, options);
 }
+const ChangeStreamInfoDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
+    mutation ChangeStreamInfo($data: ChangeStreamInput!) {
+  changeStreamInfo(data: $data)
+}
+    `;
+function useChangeStreamInfoMutation(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMutation"](ChangeStreamInfoDocument, options);
+}
+const ChangeStreamThumbnailDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
+    mutation ChangeStreamThumbnail($thumbnail: Upload!) {
+  changeStreamThumbnail(thumbnail: $thumbnail)
+}
+    `;
+function useChangeStreamThumbnailMutation(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMutation"](ChangeStreamThumbnailDocument, options);
+}
 const CreateIngressDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
     mutation CreateIngress($ingressType: Float!) {
   createIngress(ingressType: $ingressType)
@@ -1134,6 +1170,18 @@ function useGenerateStreamTokenMutation(baseOptions) {
         ...baseOptions
     };
     return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMutation"](GenerateStreamTokenDocument, options);
+}
+const RemoveStreamThumbnailDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
+    mutation RemoveStreamThumbnail {
+  removeStreamThumbnail
+}
+    `;
+function useRemoveStreamThumbnailMutation(baseOptions) {
+    const options = {
+        ...defaultOptions,
+        ...baseOptions
+    };
+    return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$apollo$2f$client$2f$react$2f$hooks$2f$useMutation$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMutation"](RemoveStreamThumbnailDocument, options);
 }
 const ChangeEmailDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
     mutation ChangeEmail($data: ChangeEmailInput!) {
@@ -1312,9 +1360,11 @@ function useUpdateSocialLinkMutation(baseOptions) {
 const FindAllCategoriesDocument = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$graphql$2d$tag$2f$lib$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["gql"]`
     query FindAllCategories {
   findAllCategories {
+    id
     title
     slug
     thumbnailUrl
+    updatedAt
   }
 }
     `;
@@ -1436,6 +1486,7 @@ const FindChannelByUsernameDocument = __TURBOPACK__imported__module__$5b$project
       isChatPremiumFollowersOnly
       category {
         title
+        id
       }
     }
     sponsrshipPlans {

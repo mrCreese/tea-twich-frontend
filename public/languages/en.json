@@ -108,6 +108,32 @@
 				"emojiPlaceholder": "Search",
 				"errorMessage": "Error while sending message"
 			}
+		},
+		"settings": {
+			"heading": "Stream Settings",
+			"thumbnail": {
+				"updateButton": "Update Image",
+				"confirmModal": {
+					"heading": "Stream Thumbnail Removal",
+					"message": "Are you sure you want to delete the stream thumbnail? This action cannot be undone"
+				},
+				"info": "Supported formats: JPG, JPEG, PNG, WEBP, GIF. Max size: 10MB",
+				"successUpdateMessage": "Stream image successfully updated",
+				"errorUpdateMEssage": "Error updating the stream image",
+				"successRemoveMessage": "Stream image successfully removed",
+				"errorRemoveMessage": "Error removing the stream image"
+			},
+			"info": {
+				"titleLabel": "Title",
+				"titlePlaceholder": "Title stream",
+				"titleDescription": "Enter the title of your stream. It should be short and memorable",
+				"categoryLabel": "Category",
+				"categoryPlaceholder": "Select a category",
+				"categoryDescription": "Select the category your content belongs to. This will help viewers find your streams more easily",
+				"submitButton": "Save changes",
+				"successMessage": "Stream settings successfully updated",
+				"errorMessage": "Error updating stream settings"
+			}
 		}
 	},
 	"success": {
@@ -123,6 +149,10 @@
 		"backToHome": "Back to Home",
 		"backToChannel": "Back to Channel",
 		"support": "If you have any questions, contact our support"
+	},
+	"notFound": {
+		"description": "Oops, something went wrong",
+		"backToHome": "Back to Home"
 	},
 	"auth": {
 		"register": {

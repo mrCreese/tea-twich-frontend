@@ -14,11 +14,12 @@ import {
 } from '@/components/ui/common/Card';
 
 import { HOME } from '@/libs/constants/links.constant';
+import { NO_INDEX_PAGE } from '@/libs/constants/seo.constants';
 
 export async function generateMetadata(): Promise<Metadata> {
 	const t = await getTranslations('success');
 
-	return { title: t('heading'), robots: { index: false, follow: false } };
+	return { title: t('heading'), ...NO_INDEX_PAGE };
 }
 
 export default async function SuccessPage(props: {

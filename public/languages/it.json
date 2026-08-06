@@ -108,6 +108,32 @@
 				"emojiPlaceholder": "Cerca",
 				"errorMessage": "Errore durante invio messagio"
 			}
+		},
+		"settings": {
+			"heading": "Parametri del stream",
+			"thumbnail": {
+				"updateButton": "Aggiornare immagine",
+				"confirmModal": {
+					"heading": "Eliminazione preview del stream",
+					"message": "Sei sicuro di vuoler eliminare immagine del stream? "
+				},
+				"info": "Formato permesso: JPG, JPEG, PNG, WEBP, GIF. Dimenssione massima: 10MB",
+				"successUpdateMessage": "Immagine del stream aggiornato",
+				"errorUpdateMEssage": "Errore durante aggiornamento immagine",
+				"successRemoveMessage": "Immagine del stream elliminato",
+				"errorRemoveMessage": "Errore durante eliminazione del immagine"
+			},
+			"info": {
+				"titleLabel": "Nome",
+				"titlePlaceholder": "Nome del Stream",
+				"titleDescription": "Inserire nome del tuo stream",
+				"categoryLabel": "Categoria",
+				"categoryPlaceholder": "Scegli categoria",
+				"categoryDescription": "Scegli categoria, alla qualle corisponde tuo account. Questa aiutera a spettatori facilmente trovare tuo stream",
+				"submitButton": "Salvare modifiche",
+				"successMessage": "Impostazioni del stream salvati con successo",
+				"errorMessage": "Errore durante salvataggio impostazioni del stream"
+			}
 		}
 	},
 	"success": {
@@ -123,6 +149,10 @@
 		"backToHome": "Tornare su pagina principale",
 		"backToChannel": "Tornare sul canale",
 		"support": "Sei hai domande, chiedi al nostro servizio"
+	},
+	"notFound": {
+		"description": "Oops, Qualcosa non ha funzionato",
+		"backToHome": "Tornare su pagina principale"
 	},
 	"auth": {
 		"register": {

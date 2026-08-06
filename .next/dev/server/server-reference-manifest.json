@@ -13,11 +13,18 @@
           "async": false,
           "exportedName": "getCurrentLanguage",
           "filename": "src/libs/i18n/language.ts"
+        },
+        "app/_not-found/page": {
+          "moduleId": "[project]/.next-internal/server/app/_not-found/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/libs/i18n/language.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getCurrentLanguage",
+          "filename": "src/libs/i18n/language.ts"
         }
       },
       "layer": {
         "app/(site)/[username]/page": "rsc",
-        "app/(site)/page": "rsc"
+        "app/(site)/page": "rsc",
+        "app/_not-found/page": "rsc"
       },
       "filename": "src/libs/i18n/language.ts",
       "exportedName": "getCurrentLanguage"
@@ -35,11 +42,18 @@
           "async": false,
           "exportedName": "setLanguage",
           "filename": "src/libs/i18n/language.ts"
+        },
+        "app/_not-found/page": {
+          "moduleId": "[project]/.next-internal/server/app/_not-found/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/libs/i18n/language.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "setLanguage",
+          "filename": "src/libs/i18n/language.ts"
         }
       },
       "layer": {
         "app/(site)/[username]/page": "rsc",
-        "app/(site)/page": "rsc"
+        "app/(site)/page": "rsc",
+        "app/_not-found/page": "rsc"
       },
       "filename": "src/libs/i18n/language.ts",
       "exportedName": "setLanguage"

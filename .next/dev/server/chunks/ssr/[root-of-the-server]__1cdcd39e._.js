@@ -78,6 +78,8 @@ const __TURBOPACK__default__export__ = ColorSwitcher;
 "use strict";
 
 __turbopack_context__.s([
+    "APP_URL",
+    ()=>APP_URL,
     "MEDIA_URL",
     ()=>MEDIA_URL,
     "SERVER_URL",
@@ -85,6 +87,7 @@ __turbopack_context__.s([
     "WEBSOCKET_URL",
     ()=>WEBSOCKET_URL
 ]);
+const APP_URL = ("TURBOPACK compile-time value", "http://localhost:3000");
 const SERVER_URL = ("TURBOPACK compile-time value", "http://localhost:4000/graphql");
 const WEBSOCKET_URL = ("TURBOPACK compile-time value", "ws://localhost:4000/graphql");
 const MEDIA_URL = ("TURBOPACK compile-time value", "http://localhost:9000/twitch-copy-files");

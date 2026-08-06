@@ -11,7 +11,8 @@ import { Skeleton } from '@/components/ui/common/Skeleton';
 
 import {
 	type FindChannelByUsernameQuery,
-	useFindMyFollowingsQuery
+	useFindMyFollowingsQuery,
+	useFindSponsorsByChannelQuery
 } from '@/graphql/generated/output';
 
 import useAuth from '@/hooks/useAuth';
@@ -44,14 +45,39 @@ function LiveChat({
 		useFindMyFollowingsQuery({ skip: !isAuthenticated });
 
 	const followings = followingsData?.findMyFollowings ?? [];
+
+	const { data: sponsrsData, loading: isLoadingSponsors } =
+		useFindSponsorsByChannelQuery({
+			variables: { channelId: channel.id }
+		});
+
+	const sponsors = sponsrsData?.findSponsorsByChannel ?? [];
+
+	const isOwnerChannel = user?.id === channel.id;
+
+	const isFollower = followings.some(
+		following => following.followingId === channel.id
+	);
+	const isSponsor = sponsors.some(sponsor => sponsor.user.id === user?.id);
+
 	const partecipant = useRemoteParticipant(channel.id);
 
 	const isOnline =
 		partecipant && connectionState === ConnectionState.Connected;
 
-	const isDisabled = !isOnline || !isAuthenticated || isLoadingProfile;
+	const isDisabled =
+		!isOnline ||
+		!isAuthenticated ||
+		!isChatEnabled ||
+		(isChatFollowersOnly && !isFollower && !isOwnerChannel) ||
+		(isChatPremiumFollowersOnly && !isSponsor && !isOwnerChannel);
 
-	if (connectionState === ConnectionState.Connecting || isLoadingProfile) {
+	if (
+		connectionState === ConnectionState.Connecting ||
+		isLoadingProfile ||
+		isLoadingFollowings ||
+		isLoadingSponsors
+	) {
 		return <LoadingChat />;
 	}
 
@@ -65,9 +91,9 @@ function LiveChat({
 					<>
 						<MessagesList channel={channel} />
 						<ChatInfo
-							isOwnerChannel={true}
-							isFollower={true}
-							isSponsor={true}
+							isOwnerChannel={isOwnerChannel}
+							isFollower={isFollower}
+							isSponsor={isSponsor}
 							isChatEnabled={isChatEnabled}
 							isChatFollowersOnly={isChatFollowersOnly}
 							isChatPremiumFollowersOnly={
